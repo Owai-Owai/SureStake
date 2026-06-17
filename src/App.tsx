@@ -11,6 +11,7 @@ import { LossExplainerDialog } from './components/Ledger/LossExplainerDialog';
 import { SourcesView } from './components/Sources/SourcesView';
 import { MeView } from './components/Me/MeView';
 import { mockPredictions } from './services/mockData';
+import { getCalendarLabels } from './services/utils';
 
 const AppContent: React.FC = () => {
   const { activeTab, activeDetailMatch, activeLossExplanation, toast } = useAppState();
@@ -19,6 +20,8 @@ const AppContent: React.FC = () => {
   const [locksSubTab, setLocksSubTab] = useState<'today' | 'tomorrow' | 'dayAfter'>('today');
   const [selectedLeague, setSelectedLeague] = useState('All Leagues');
   const [selectedRiskProfile, setSelectedRiskProfile] = useState<'all' | 'safe' | 'value'>('all');
+
+  const calendarLabels = getCalendarLabels();
 
   // Filter predictions based on subtab (Today/Tomorrow/Day After), selected League, and selected Risk Profile
   const filteredPredictions = mockPredictions.filter((match) => {
@@ -66,7 +69,7 @@ const AppContent: React.FC = () => {
                   transition: 'background-color 0.2s ease'
                 }}
               >
-                Today (Jun 13)
+                {calendarLabels.today}
               </button>
               <button
                 onClick={() => setLocksSubTab('tomorrow')}
@@ -83,7 +86,7 @@ const AppContent: React.FC = () => {
                   transition: 'background-color 0.2s ease'
                 }}
               >
-                Tomorrow (Jun 14)
+                {calendarLabels.tomorrow}
               </button>
               <button
                 onClick={() => setLocksSubTab('dayAfter')}
@@ -100,7 +103,7 @@ const AppContent: React.FC = () => {
                   transition: 'background-color 0.2s ease'
                 }}
               >
-                Mon, Jun 15
+                {calendarLabels.dayAfter}
               </button>
             </div>
 

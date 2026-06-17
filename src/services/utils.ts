@@ -46,3 +46,70 @@ export function getBookmakerLink(bookmaker: string): string {
       return 'https://www.sportybet.com/';
   }
 }
+
+/**
+ * Returns formatted calendar labels for Today, Tomorrow, and Day After Tomorrow.
+ */
+export function getCalendarLabels() {
+  const today = new Date();
+  
+  const tomorrow = new Date(today);
+  tomorrow.setDate(today.getDate() + 1);
+  
+  const dayAfter = new Date(today);
+  dayAfter.setDate(today.getDate() + 2);
+  
+  const formatDate = (d: Date) => {
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  };
+  
+  const formatDayOfWeekAndDate = (d: Date) => {
+    return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  };
+  
+  return {
+    today: `Today (${formatDate(today)})`,
+    tomorrow: `Tomorrow (${formatDate(tomorrow)})`,
+    dayAfter: formatDayOfWeekAndDate(dayAfter)
+  };
+}
+
+/**
+ * Dynamically formats the kickoff time based on the active date category.
+ * If kickoff time starts with 'Mon,' or contains a hardcoded day, it replaces it
+ * with the correct weekday abbreviation for the day after tomorrow.
+ */
+export function formatKickoffTime(kickoffTime: string, dateCategory: 'today' | 'tomorrow' | 'dayAfter'): string {
+  const today = new Date();
+  
+  const formatDate = (d: Date) => {
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  };
+  
+  if (dateCategory === 'today') {
+    const dateStr = formatDate(today);
+    return kickoffTime.replace('Today,', `Today, ${dateStr} •`);
+  }
+  
+  if (dateCategory === 'tomorrow') {
+    const tomorrow = new Date(today);
+    tomorrow.setDate(today.getDate() + 1);
+    const dateStr = formatDate(tomorrow);
+    return kickoffTime.replace('Tomorrow,', `Tomorrow, ${dateStr} •`);
+  }
+  
+  if (dateCategory === 'dayAfter') {
+    const dayAfter = new Date(today);
+    dayAfter.setDate(today.getDate() + 2);
+    const weekday = dayAfter.toLocaleDateString('en-US', { weekday: 'short' }); // e.g. "Fri"
+    const dateStr = formatDate(dayAfter);
+    
+    if (kickoffTime.startsWith('Mon,')) {
+      return kickoffTime.replace('Mon,', `${weekday}, ${dateStr} •`);
+    }
+  }
+  
+  return kickoffTime;
+}
+
+

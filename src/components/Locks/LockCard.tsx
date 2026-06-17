@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import type { MatchPrediction } from '../../services/mockData';
 import { useAppState } from '../../services/stateStore';
-import { copyPredictionText } from '../../services/utils';
+import { copyPredictionText, formatKickoffTime } from '../../services/utils';
 
 interface LockCardProps {
   match: MatchPrediction;
@@ -38,7 +38,7 @@ export const LockCard: React.FC<LockCardProps> = ({ match }) => {
     <div className="lock-card" onClick={() => setActiveDetailMatch(match)}>
       <div className="lock-card-header">
         <span className={`kickoff-time ${match.isLive ? 'live' : ''}`}>
-          {match.isLive ? 'LIVE' : match.kickoffTime}
+          {match.isLive ? 'LIVE' : formatKickoffTime(match.kickoffTime, match.dateCategory)}
         </span>
         
         {/* Consensus Dots (5 sources representation) */}
