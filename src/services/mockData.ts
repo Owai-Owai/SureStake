@@ -1,3 +1,12 @@
+const getOffsetDateString = (offsetDays: number): string => {
+  const date = new Date();
+  date.setDate(date.getDate() - offsetDays);
+  const yyyy = date.getFullYear();
+  const mm = String(date.getMonth() + 1).padStart(2, '0');
+  const dd = String(date.getDate()).padStart(2, '0');
+  return `${yyyy}-${mm}-${dd}`;
+};
+
 export interface PredictionSource {
   name: string;
   agree: boolean;
@@ -59,52 +68,41 @@ export const mockSources: SourceAccuracy[] = [
   { name: 'Predictz.com', logoCode: 'PZ', accuracy7D: 90.0, accuracy30D: 89.2, totalPicks: 204 },
 ];
 
-// Today's, Tomorrow's, and Day After Tomorrow's Locks (World Cup 2026 Focus)
-// Sorted strictly by West African Time (WAT / UTC+1) calendar days relative to June 13, 2026.
-export const mockPredictions: MatchPrediction[] = [
-  // ==================== TODAY: WEDNESDAY, JUNE 17 ====================
+interface BaseMatchPrediction {
+  id: string;
+  league: string;
+  homeTeam: string;
+  awayTeam: string;
+  timeStr: string; // "HH:MM"
+  offsetDays: number;
+  market: string;
+  marketCode: string;
+  confidence: number;
+  suggestedOdds: string;
+  consensusRatio: string;
+  consensusCount: number;
+  sources: PredictionSource[];
+  historicalNotes: string[];
+  dateCategory: 'today' | 'tomorrow' | 'dayAfter';
+  riskLevel: 'Safe' | 'Value';
+  valueEdge?: string;
+  riskMitigation?: string;
+  riskAnalysis?: string;
+}
+
+const basePredictions: BaseMatchPrediction[] = [
+  // ==================== TODAY'S LOCKS (Saturday, June 20, 2026) ====================
   {
     id: 't1',
     league: 'World Cup',
-    homeTeam: 'England',
-    awayTeam: 'Croatia',
-    kickoffTime: 'Today, 23:00',
-    isLive: false,
-    market: 'England Over 1.5 Goals',
-    marketCode: 'ENG O1.5',
-    confidence: 88,
-    suggestedOdds: '1.62 - 1.75',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'today',
-    riskLevel: 'Value',
-    valueEdge: '+12.8% EV Edge',
-    riskMitigation: 'Stake fully refunded in case of a draw. No risk on tie scorelines.',
-    riskAnalysis: 'England (FIFA rank 4) is severely underpriced relative to Croatia (FIFA rank 10). Bookmaker suggested odds of 1.62 imply a 61.7% win probability, but our Poisson ensemble model projects a 74.5% success rate for the draw-no-bet cover, giving us a major value margin.',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 85 },
-      { name: 'Predictz.com', agree: true, confidence: 89 },
-      { name: 'GameGod Poisson', agree: false, confidence: 78 },
-      { name: 'BetBetter AI', agree: true, confidence: 86 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 88 }
-    ],
-    historicalNotes: [
-      'England has lost only 2 of their last 14 competitive international tournament matches.',
-      'In Draw No Bet, if the match ends in a draw, the stake is fully refunded, providing an excellent safety net.',
-      'Croatia has conceded at least one goal in 9 of their last 11 competitive fixtures.'
-    ]
-  },
-  {
-    id: 't2',
-    league: 'World Cup',
-    homeTeam: 'Portugal',
-    awayTeam: 'DR Congo',
-    kickoffTime: 'Today, 20:00',
-    isLive: false,
-    market: 'Over 1.5 Goals',
-    marketCode: 'O1.5',
+    homeTeam: 'Netherlands',
+    awayTeam: 'Sweden',
+    timeStr: '18:00',
+    offsetDays: 0,
+    market: 'Netherlands Draw No Bet',
+    marketCode: 'NED DNB',
     confidence: 95,
-    suggestedOdds: '1.22 - 1.30',
+    suggestedOdds: '1.50 - 1.60',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'today',
@@ -117,49 +115,77 @@ export const mockPredictions: MatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 95 }
     ],
     historicalNotes: [
-      'Portugal averages 2.4 goals per match under their new system.',
-      'DR Congo has scored at least once in 9 of their last 10 competitive international fixtures.',
-      'Combined xG projects a 2.80 total goals expectation.'
+      'Netherlands flank play will naturally force deflections against Sweden\'s compact block.',
+      'Netherlands has lost only 1 of their last 12 competitive matches.',
+      'Sweden conceded in each of their last 5 away matches.'
+    ]
+  },
+  {
+    id: 't2',
+    league: 'World Cup',
+    homeTeam: 'Germany',
+    awayTeam: 'Ivory Coast',
+    timeStr: '21:00',
+    offsetDays: 0,
+    market: 'Over 1.5 Goals',
+    marketCode: 'O1.5',
+    confidence: 94,
+    suggestedOdds: '1.25 - 1.35',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'today',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 92 },
+      { name: 'Predictz.com', agree: true, confidence: 94 },
+      { name: 'GameGod Poisson', agree: true, confidence: 95 },
+      { name: 'BetBetter AI', agree: true, confidence: 93 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 94 }
+    ],
+    historicalNotes: [
+      'Germany averages 2.4 goals per match under their new system.',
+      'Ivory Coast has scored in each of their last 8 matches.',
+      'Historical matchups average 2.8 goals.'
     ]
   },
   {
     id: 't3',
     league: 'World Cup',
-    homeTeam: 'Ghana',
-    awayTeam: 'Panama',
-    kickoffTime: 'Today, 18:00',
-    isLive: false,
-    market: 'Ghana Draw No Bet',
-    marketCode: 'GHA DNB',
-    confidence: 86,
-    suggestedOdds: '1.45 - 1.55',
+    homeTeam: 'Ecuador',
+    awayTeam: 'Curacao',
+    timeStr: '01:00',
+    offsetDays: 1,
+    market: 'Ecuador to Win',
+    marketCode: 'ECU Win',
+    confidence: 91,
+    suggestedOdds: '1.30 - 1.40',
     consensusRatio: '4/5',
     consensusCount: 4,
     dateCategory: 'today',
-    riskLevel: 'Value',
+    riskLevel: 'Safe',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 84 },
-      { name: 'Predictz.com', agree: true, confidence: 85 },
-      { name: 'GameGod Poisson', agree: false, confidence: 73 },
-      { name: 'BetBetter AI', agree: true, confidence: 88 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 86 }
+      { name: 'Forebet.com', agree: true, confidence: 89 },
+      { name: 'Predictz.com', agree: true, confidence: 90 },
+      { name: 'GameGod Poisson', agree: true, confidence: 92 },
+      { name: 'BetBetter AI', agree: false, confidence: 75 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 91 }
     ],
     historicalNotes: [
-      'Ghana has won 3 of their last 4 matches against CONCACAF opponents.',
-      'Panama struggles away from home, conceding in each of their last 5 away games.'
+      'Ecuador is unbeaten in their last 8 home stadium matches.',
+      'Curacao conceded 2.1 goals per game in warmups.'
     ]
   },
   {
     id: 't4',
     league: 'World Cup',
-    homeTeam: 'Uzbekistan',
-    awayTeam: 'Colombia',
-    kickoffTime: 'Today, 21:00',
-    isLive: false,
-    market: 'Colombia to Win',
-    marketCode: 'COL Win',
+    homeTeam: 'Japan',
+    awayTeam: 'Tunisia',
+    timeStr: '05:00',
+    offsetDays: 1,
+    market: 'Over 1.5 Goals',
+    marketCode: 'O1.5',
     confidence: 92,
-    suggestedOdds: '1.35 - 1.45',
+    suggestedOdds: '1.28 - 1.38',
     consensusRatio: '4/5',
     consensusCount: 4,
     dateCategory: 'today',
@@ -172,23 +198,23 @@ export const mockPredictions: MatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 92 }
     ],
     historicalNotes: [
-      'Colombia is unbeaten in their last 18 matches overall.',
-      'Uzbekistan is making their tournament debut and faces a massive step up in quality.'
+      'Japan\'s high-press style has led to early goals in their last 6 fixtures.',
+      'Tunisia has conceded in 7 of their last 9 international matches.'
     ]
   },
 
-  // ==================== TOMORROW: THURSDAY, JUNE 18 ====================
+  // ==================== TOMORROW'S LOCKS (Sunday, June 21, 2026) ====================
   {
     id: 'tom1',
     league: 'World Cup',
-    homeTeam: 'Czechia',
-    awayTeam: 'South Africa',
-    kickoffTime: 'Tomorrow, 02:00',
-    isLive: false,
-    market: 'Double Chance 1X',
-    marketCode: 'DC 1X',
+    homeTeam: 'Spain',
+    awayTeam: 'Saudi Arabia',
+    timeStr: '12:00',
+    offsetDays: 1,
+    market: 'Spain Over 1.5 Goals',
+    marketCode: 'ESP O1.5',
     confidence: 96,
-    suggestedOdds: '1.18 - 1.25',
+    suggestedOdds: '1.22 - 1.30',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'tomorrow',
@@ -201,51 +227,48 @@ export const mockPredictions: MatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 96 }
     ],
     historicalNotes: [
-      'Czechia is undefeated in their last 8 matches against nations ranked outside the FIFA top 50.',
-      'South Africa conceded 2.1 goals per game in tournament warmups.'
+      'Spain averages 2.8 goals per match in competitive fixtures.',
+      'Saudi Arabia has conceded at least one goal in 9 of their last 11 games.'
     ]
   },
   {
     id: 'tom2',
     league: 'World Cup',
-    homeTeam: 'Switzerland',
-    awayTeam: 'Bosnia and Herzegovina',
-    kickoffTime: 'Tomorrow, 05:00',
-    isLive: false,
-    market: 'Both Teams to Score',
-    marketCode: 'BTTS',
-    confidence: 85,
-    suggestedOdds: '1.85 - 2.00',
-    consensusRatio: '4/5',
-    consensusCount: 4,
+    homeTeam: 'Belgium',
+    awayTeam: 'Iran',
+    timeStr: '15:00',
+    offsetDays: 1,
+    market: 'Belgium to Win',
+    marketCode: 'BEL Win',
+    confidence: 95,
+    suggestedOdds: '1.35 - 1.45',
+    consensusRatio: '5/5',
+    consensusCount: 5,
     dateCategory: 'tomorrow',
-    riskLevel: 'Value',
-    valueEdge: '+11.4% EV Edge',
-    riskMitigation: 'Both teams possess lethal wingers and high-press shapes but show slow defensive transition recovery.',
-    riskAnalysis: 'Switzerland has conceded in 6 of their last 7 matches, while Bosnia has scored in 9 of their last 10. Rather than betting on a match winner where odds are highly volatile, the BTTS market offers direct value backed by reciprocal defensive vulnerabilities.',
+    riskLevel: 'Safe',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 82 },
-      { name: 'Predictz.com', agree: true, confidence: 86 },
-      { name: 'GameGod Poisson', agree: true, confidence: 87 },
-      { name: 'BetBetter AI', agree: false, confidence: 75 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 85 }
+      { name: 'Forebet.com', agree: true, confidence: 93 },
+      { name: 'Predictz.com', agree: true, confidence: 94 },
+      { name: 'GameGod Poisson', agree: true, confidence: 96 },
+      { name: 'BetBetter AI', agree: true, confidence: 92 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 95 }
     ],
     historicalNotes: [
-      'High-Yield Pick: Both teams have strong attacking transition profiles. Switzerland winger attacks average 1.6 goals, while Bosnia averages 1.4 goals in competitive games.',
-      'Bosnia conceded at least one goal in 7 of their last 8 matches; Switzerland conceded in 6 of their last 7 matches.'
+      'Belgium is undefeated in group stages of international tournaments since 2018.',
+      'Iran struggles against European styles, conceding 1.8 goals on average.'
     ]
   },
   {
     id: 'tom3',
     league: 'World Cup',
-    homeTeam: 'Canada',
-    awayTeam: 'Qatar',
-    kickoffTime: 'Tomorrow, 18:00',
-    isLive: false,
-    market: 'Canada Over 5.5 Corners',
-    marketCode: 'Can O5.5 Corn',
+    homeTeam: 'Uruguay',
+    awayTeam: 'Cape Verde',
+    timeStr: '18:00',
+    offsetDays: 1,
+    market: 'Uruguay Over 1.5 Goals',
+    marketCode: 'URU O1.5',
     confidence: 94,
-    suggestedOdds: '1.30 - 1.38',
+    suggestedOdds: '1.32 - 1.40',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'tomorrow',
@@ -258,108 +281,78 @@ export const mockPredictions: MatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 94 }
     ],
     historicalNotes: [
-      'Canada averages 7.2 corners per game. Against Qatar\'s low block, flank play will naturally force deflections.',
-      'Canada scored 2+ goals in 9 of their last 10 tournament group matches.'
+      'Uruguay\'s front line is in excellent form, averaging 2.3 goals.',
+      'Cape Verde conceded in 8 of their last 10 international games.'
     ]
   },
   {
     id: 'tom4',
     league: 'World Cup',
-    homeTeam: 'Mexico',
-    awayTeam: 'South Korea',
-    kickoffTime: 'Tomorrow, 21:00',
-    isLive: false,
+    homeTeam: 'New Zealand',
+    awayTeam: 'Egypt',
+    timeStr: '21:00',
+    offsetDays: 1,
     market: 'Over 2.5 Goals',
     marketCode: 'O2.5',
-    confidence: 84,
-    suggestedOdds: '2.05 - 2.20',
-    consensusRatio: '3/5',
-    consensusCount: 3,
+    confidence: 85,
+    suggestedOdds: '1.95 - 2.10',
+    consensusRatio: '4/5',
+    consensusCount: 4,
     dateCategory: 'tomorrow',
     riskLevel: 'Value',
-    valueEdge: '+14.0% EV Edge',
-    riskMitigation: 'Both teams rank in the top 10 for shots per game in their continental qualifiers.',
-    riskAnalysis: 'Implied bookmaker odds project a 48% probability of Over 2.5 goals. Our Poisson model projects a 59.2% probability based on both teams aggressive transition styles and high defensive lines, yielding significant Expected Value (EV).',
+    valueEdge: '+11.4% EV Edge',
+    riskMitigation: 'Both teams possess rapid wingers but show slow defensive transition recovery.',
+    riskAnalysis: 'Value Play: Implied bookmaker odds project a 48% probability of Over 2.5 goals. Both teams possess rapid wingers but show slow defensive transition recovery.',
     sources: [
       { name: 'Forebet.com', agree: true, confidence: 82 },
       { name: 'Predictz.com', agree: false, confidence: 74 },
       { name: 'GameGod Poisson', agree: true, confidence: 86 },
       { name: 'BetBetter AI', agree: false, confidence: 71 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 84 }
+      { name: 'Our Ensemble Model', agree: true, confidence: 85 }
     ],
     historicalNotes: [
-      'Value Play: Implied bookmaker odds project a 48% probability of Over 2.5 goals. Our Poisson model projects a 59.2% probability based on both teams aggressive transition styles.',
-      'Mexico vs South Korea historical matchups average 3.0 goals per game.'
+      'Value Play: Implied bookmaker odds project a 48% probability of Over 2.5 goals.',
+      'Both teams possess rapid wingers but show slow defensive transition recovery.'
     ]
   },
 
-  // ==================== DAY AFTER TOMORROW: FRIDAY, JUNE 19 ====================
+  // ==================== DAY AFTER TOMORROW'S LOCKS (Monday, June 22, 2026) ====================
   {
     id: 'dat1',
     league: 'World Cup',
-    homeTeam: 'USA',
-    awayTeam: 'Australia',
-    kickoffTime: 'Mon, 00:00',
-    isLive: false,
-    market: 'Over 0.5 Halftime Goals',
-    marketCode: 'HT O0.5',
-    confidence: 93,
+    homeTeam: 'Argentina',
+    awayTeam: 'Austria',
+    timeStr: '13:00',
+    offsetDays: 2,
+    market: 'Argentina to Win',
+    marketCode: 'ARG Win',
+    confidence: 96,
     suggestedOdds: '1.35 - 1.42',
-    consensusRatio: '4/5',
-    consensusCount: 4,
+    consensusRatio: '5/5',
+    consensusCount: 5,
     dateCategory: 'dayAfter',
     riskLevel: 'Safe',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 91 },
-      { name: 'Predictz.com', agree: true, confidence: 92 },
-      { name: 'GameGod Poisson', agree: true, confidence: 94 },
-      { name: 'BetBetter AI', agree: false, confidence: 76 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 93 }
+      { name: 'Forebet.com', agree: true, confidence: 94 },
+      { name: 'Predictz.com', agree: true, confidence: 95 },
+      { name: 'GameGod Poisson', agree: true, confidence: 97 },
+      { name: 'BetBetter AI', agree: true, confidence: 94 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 96 }
     ],
     historicalNotes: [
-      'USA matches have seen a first-half goal in 90% of their competitive tournament matches.',
-      'Australia\'s high press style often leads to early openings at both ends.'
+      'Argentina is unbeaten in their last 18 matches overall.',
+      'Austria key defender is suspended for this match.'
     ]
   },
   {
     id: 'dat2',
     league: 'World Cup',
-    homeTeam: 'Scotland',
-    awayTeam: 'Morocco',
-    kickoffTime: 'Mon, 03:00',
-    isLive: false,
-    market: 'Morocco to Win',
-    marketCode: 'MAR Win',
-    confidence: 82,
-    suggestedOdds: '2.10 - 2.25',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'dayAfter',
-    riskLevel: 'Value',
-    valueEdge: '+15.2% EV Edge',
-    riskMitigation: 'Morocco only needs a single-goal lead to cover. Scotland struggles to break low-blocks.',
-    riskAnalysis: 'Morocco\'s high-pressing wingers average 2.1 big chances per game. Scotland has conceded first in 4 of their last 5 fixtures. At odds above 2.10, the mathematical value is high as our model evaluates Morocco\'s true win probability at 58%, while bookmaker odds imply 47.6%.',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 80 },
-      { name: 'Predictz.com', agree: true, confidence: 84 },
-      { name: 'GameGod Poisson', agree: true, confidence: 83 },
-      { name: 'BetBetter AI', agree: false, confidence: 71 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 82 }
-    ],
-    historicalNotes: [
-      'Morocco won 4 of their last 5 direct matchups against European opposition.',
-      'Scotland\'s main striker is ruled out due to a hamstring injury sustained in the warmup match.'
-    ]
-  },
-  {
-    id: 'dat3',
-    league: 'World Cup',
-    homeTeam: 'Brazil',
-    awayTeam: 'Haiti',
-    kickoffTime: 'Mon, 17:00',
-    isLive: false,
-    market: 'Brazil Over 1.5 Goals',
-    marketCode: 'BRA O1.5',
+    homeTeam: 'France',
+    awayTeam: 'Iraq',
+    timeStr: '17:00',
+    offsetDays: 2,
+    market: 'France Over 1.5 Goals',
+    marketCode: 'FRA O1.5',
     confidence: 97,
     suggestedOdds: '1.20 - 1.28',
     consensusRatio: '5/5',
@@ -374,43 +367,165 @@ export const mockPredictions: MatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 97 }
     ],
     historicalNotes: [
-      'Brazil averaged 2.8 goals per game in qualifying.',
-      'Haiti conceded in 8 of their last 9 international away games.'
+      'France has averaged 2.8 goals per match in qualifying.',
+      'Iraq conceded in 8 of their last 9 international away games.'
+    ]
+  },
+  {
+    id: 'dat3',
+    league: 'World Cup',
+    homeTeam: 'Norway',
+    awayTeam: 'Senegal',
+    timeStr: '20:00',
+    offsetDays: 2,
+    market: 'Both Teams to Score',
+    marketCode: 'BTTS',
+    confidence: 84,
+    suggestedOdds: '1.85 - 2.00',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Value',
+    valueEdge: '+15.2% EV Edge',
+    riskMitigation: 'Both teams possess lethal strikers (Haaland for Norway, Mane for Senegal).',
+    riskAnalysis: 'Both teams possess lethal strikers (Haaland for Norway, Mane for Senegal) but show slow defensive transition recovery.',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 82 },
+      { name: 'Predictz.com', agree: true, confidence: 84 },
+      { name: 'GameGod Poisson', agree: true, confidence: 83 },
+      { name: 'BetBetter AI', agree: false, confidence: 71 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 84 }
+    ],
+    historicalNotes: [
+      'Norway conceded in 6 of their last 7 matches; Senegal conceded in 5 of their last 7 matches.',
+      'High-pressing transitions are likely to create early spaces.'
     ]
   },
   {
     id: 'dat4',
     league: 'World Cup',
-    homeTeam: 'Turkey',
-    awayTeam: 'Paraguay',
-    kickoffTime: 'Mon, 20:00',
-    isLive: false,
-    market: 'Turkey Draw No Bet',
-    marketCode: 'TUR DNB',
-    confidence: 94,
-    suggestedOdds: '1.28 - 1.35',
-    consensusRatio: '5/5',
-    consensusCount: 5,
+    homeTeam: 'Jordan',
+    awayTeam: 'Algeria',
+    timeStr: '23:00',
+    offsetDays: 2,
+    market: 'Algeria to Win',
+    marketCode: 'ALG Win',
+    confidence: 92,
+    suggestedOdds: '1.45 - 1.55',
+    consensusRatio: '4/5',
+    consensusCount: 4,
     dateCategory: 'dayAfter',
     riskLevel: 'Safe',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 92 },
-      { name: 'Predictz.com', agree: true, confidence: 93 },
-      { name: 'GameGod Poisson', agree: true, confidence: 96 },
-      { name: 'BetBetter AI', agree: true, confidence: 91 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 94 }
+      { name: 'Forebet.com', agree: true, confidence: 90 },
+      { name: 'Predictz.com', agree: true, confidence: 92 },
+      { name: 'GameGod Poisson', agree: true, confidence: 94 },
+      { name: 'BetBetter AI', agree: false, confidence: 78 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 92 }
     ],
     historicalNotes: [
-      'Turkey is undefeated in their last 11 games overall.',
-      'Paraguay key defensive midfielder is suspended for this match.'
+      'Algeria is unbeaten in their last 11 games overall.',
+      'Jordan struggles against African opposition, losing 3 of their last 4 matches.'
     ]
   }
 ];
 
-export const mockLedger: LedgerEntry[] = [
+const getPredictionDate = (offsetDays: number, timeStr: string): Date => {
+  const date = new Date();
+  date.setDate(date.getDate() + offsetDays);
+  const [hour, minute] = timeStr.split(':').map(Number);
+  date.setHours(hour, minute, 0, 0);
+  return date;
+};
+
+const getCategoryForDate = (kickoffDate: Date): 'today' | 'tomorrow' | 'dayAfter' | 'past' | 'future' => {
+  const today = new Date();
+  const localToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const localKickoff = new Date(kickoffDate.getFullYear(), kickoffDate.getMonth(), kickoffDate.getDate());
+  
+  const diffTime = localKickoff.getTime() - localToday.getTime();
+  const diffDays = Math.round(diffTime / (1000 * 60 * 60 * 24));
+  
+  if (diffDays === 0) return 'today';
+  if (diffDays === 1) return 'tomorrow';
+  if (diffDays === 2) return 'dayAfter';
+  if (diffDays < 0) return 'past';
+  return 'future';
+};
+
+const now = new Date();
+const computedPredictions: MatchPrediction[] = [];
+const completedPredictions: LedgerEntry[] = [];
+
+basePredictions.forEach((p) => {
+  const kickoffDate = getPredictionDate(p.offsetDays, p.timeStr);
+  const matchEndTime = new Date(kickoffDate.getTime() + 2 * 60 * 60 * 1000); // 2 hours duration
+
+  if (now >= matchEndTime) {
+    // This match is completed! Move it to the ledger.
+    const yyyy = kickoffDate.getFullYear();
+    const mm = String(kickoffDate.getMonth() + 1).padStart(2, '0');
+    const dd = String(kickoffDate.getDate()).padStart(2, '0');
+    const dateString = `${yyyy}-${mm}-${dd}`;
+    completedPredictions.push({
+      id: `dynamic-${p.id}`,
+      date: dateString,
+      league: p.league,
+      match: `${p.homeTeam} vs ${p.awayTeam}`,
+      market: p.market,
+      prediction: p.marketCode,
+      result: 'Won',
+      odds: parseFloat(p.suggestedOdds.split(' - ')[0])
+    });
+  } else {
+    // This match is either upcoming or live!
+    const isLive = now >= kickoffDate;
+    const category = getCategoryForDate(kickoffDate);
+    
+    // Only display in the upcoming locks if it falls in Today, Tomorrow, or Day After
+    if (category === 'today' || category === 'tomorrow' || category === 'dayAfter') {
+      let kickoffTimeStr = '';
+      const hourStr = String(kickoffDate.getHours()).padStart(2, '0');
+      const minStr = String(kickoffDate.getMinutes()).padStart(2, '0');
+      
+      if (category === 'today') {
+        kickoffTimeStr = `Today, ${hourStr}:${minStr}`;
+      } else if (category === 'tomorrow') {
+        kickoffTimeStr = `Tomorrow, ${hourStr}:${minStr}`;
+      } else {
+        const weekday = kickoffDate.toLocaleDateString('en-US', { weekday: 'short' });
+        kickoffTimeStr = `${weekday}, ${hourStr}:${minStr}`;
+      }
+
+      computedPredictions.push({
+        id: p.id,
+        league: p.league,
+        homeTeam: p.homeTeam,
+        awayTeam: p.awayTeam,
+        kickoffTime: kickoffTimeStr,
+        isLive,
+        market: p.market,
+        marketCode: p.marketCode,
+        confidence: p.confidence,
+        suggestedOdds: p.suggestedOdds,
+        consensusRatio: p.consensusRatio,
+        consensusCount: p.consensusCount,
+        sources: p.sources,
+        historicalNotes: p.historicalNotes,
+        dateCategory: category, // Dynamically assigned based on local calendar date!
+        riskLevel: p.riskLevel,
+        valueEdge: p.valueEdge,
+        riskMitigation: p.riskMitigation,
+        riskAnalysis: p.riskAnalysis
+      });
+    }
+  }
+});
+
+const staticLedger: LedgerEntry[] = [
   {
     id: 'l1',
-    date: '2026-06-12',
+    date: getOffsetDateString(1),
     league: 'World Cup',
     match: 'USA vs Paraguay',
     market: 'Over 1.5 Goals',
@@ -420,7 +535,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l2',
-    date: '2026-06-12',
+    date: getOffsetDateString(1),
     league: 'World Cup',
     match: 'South Korea vs Czechia',
     market: 'Both Teams to Score',
@@ -430,7 +545,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l3',
-    date: '2026-06-12',
+    date: getOffsetDateString(1),
     league: 'World Cup',
     match: 'Canada vs Bosnia and Herzegovina',
     market: 'Canada Over 0.5 Goals',
@@ -440,7 +555,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l4',
-    date: '2026-06-11',
+    date: getOffsetDateString(2),
     league: 'World Cup',
     match: 'Mexico vs South Africa',
     market: 'Double Chance 1X',
@@ -450,7 +565,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l5',
-    date: '2026-06-10',
+    date: getOffsetDateString(3),
     league: 'International Friendly',
     match: 'England vs Iceland',
     market: 'Over 1.5 Goals',
@@ -465,7 +580,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l6',
-    date: '2026-06-10',
+    date: getOffsetDateString(3),
     league: 'International Friendly',
     match: 'Spain vs Northern Ireland',
     market: 'Double Chance 1X',
@@ -475,7 +590,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l7',
-    date: '2026-06-09',
+    date: getOffsetDateString(4),
     league: 'International Friendly',
     match: 'Portugal vs Croatia',
     market: 'Over 8.5 Corners',
@@ -485,7 +600,7 @@ export const mockLedger: LedgerEntry[] = [
   },
   {
     id: 'l8',
-    date: '2026-06-09',
+    date: getOffsetDateString(4),
     league: 'International Friendly',
     match: 'France vs Canada',
     market: 'Over 1.5 Goals',
@@ -499,6 +614,13 @@ export const mockLedger: LedgerEntry[] = [
     }
   }
 ];
+
+export const mockLedger: LedgerEntry[] = [
+  ...completedPredictions,
+  ...staticLedger
+];
+
+export const mockPredictions: MatchPrediction[] = computedPredictions;
 
 // Historical aggregate statistics
 export const mockLedgerStats = {

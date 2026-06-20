@@ -86,16 +86,24 @@ export function formatKickoffTime(kickoffTime: string, dateCategory: 'today' | '
     return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   };
   
+  let tzSuffix = ' WAT';
+  try {
+    const offset = today.getTimezoneOffset();
+    if (offset === -120) tzSuffix = ' CAT';
+    if (offset === -180) tzSuffix = ' EAT';
+    if (offset === 0) tzSuffix = ' GMT';
+  } catch (e) {}
+  
   if (dateCategory === 'today') {
     const dateStr = formatDate(today);
-    return kickoffTime.replace('Today,', `Today, ${dateStr} •`);
+    return kickoffTime.replace('Today,', `Today, ${dateStr} •`) + tzSuffix;
   }
   
   if (dateCategory === 'tomorrow') {
     const tomorrow = new Date(today);
     tomorrow.setDate(today.getDate() + 1);
     const dateStr = formatDate(tomorrow);
-    return kickoffTime.replace('Tomorrow,', `Tomorrow, ${dateStr} •`);
+    return kickoffTime.replace('Tomorrow,', `Tomorrow, ${dateStr} •`) + tzSuffix;
   }
   
   if (dateCategory === 'dayAfter') {
@@ -104,12 +112,13 @@ export function formatKickoffTime(kickoffTime: string, dateCategory: 'today' | '
     const weekday = dayAfter.toLocaleDateString('en-US', { weekday: 'short' }); // e.g. "Fri"
     const dateStr = formatDate(dayAfter);
     
-    if (kickoffTime.startsWith('Mon,')) {
-      return kickoffTime.replace('Mon,', `${weekday}, ${dateStr} •`);
+    const parts = kickoffTime.split(',');
+    if (parts.length > 1) {
+      return `${weekday}, ${dateStr} •${parts.slice(1).join(',')}` + tzSuffix;
     }
   }
   
-  return kickoffTime;
+  return kickoffTime + tzSuffix;
 }
 
 
