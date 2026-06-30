@@ -61,38 +61,36 @@ NAME_TO_CODE = {
 # Rich mock fixture data matching World Cup 2026 and core European leagues
 MOCK_FIXTURES = {
     "WC": [
-        {"homeTeam": "England", "awayTeam": "Croatia", "date": "2026-06-17 23:00", "status": "SCHEDULED"},
-        {"homeTeam": "Portugal", "awayTeam": "DR Congo", "date": "2026-06-17 20:00", "status": "SCHEDULED"},
-        {"homeTeam": "Ghana", "awayTeam": "Panama", "date": "2026-06-17 18:00", "status": "SCHEDULED"},
-        {"homeTeam": "Uzbekistan", "awayTeam": "Colombia", "date": "2026-06-17 21:00", "status": "SCHEDULED"},
-        {"homeTeam": "Czechia", "awayTeam": "South Africa", "date": "2026-06-18 02:00", "status": "SCHEDULED"},
-        {"homeTeam": "Switzerland", "awayTeam": "Bosnia and Herzegovina", "date": "2026-06-18 05:00", "status": "SCHEDULED"},
-        {"homeTeam": "Canada", "awayTeam": "Qatar", "date": "2026-06-18 18:00", "status": "SCHEDULED"},
-        {"homeTeam": "Mexico", "awayTeam": "South Korea", "date": "2026-06-18 21:00", "status": "SCHEDULED"},
-        {"homeTeam": "USA", "awayTeam": "Australia", "date": "2026-06-22 00:00", "status": "SCHEDULED"},
-        {"homeTeam": "Scotland", "awayTeam": "Morocco", "date": "2026-06-22 03:00", "status": "SCHEDULED"},
-        {"homeTeam": "Brazil", "awayTeam": "Haiti", "date": "2026-06-22 17:00", "status": "SCHEDULED"},
-        {"homeTeam": "Turkey", "awayTeam": "Paraguay", "date": "2026-06-22 20:00", "status": "SCHEDULED"}
+        {"homeTeam": "South Africa", "awayTeam": "Canada", "date": "2026-06-28 19:00", "status": "SCHEDULED"},
+        {"homeTeam": "United States", "awayTeam": "Bosnia and Herzegovina", "date": "2026-06-28 23:00", "status": "SCHEDULED"},
+        {"homeTeam": "Brazil", "awayTeam": "Japan", "date": "2026-06-29 17:00", "status": "SCHEDULED"},
+        {"homeTeam": "Germany", "awayTeam": "Paraguay", "date": "2026-06-29 20:30", "status": "SCHEDULED"},
+        {"homeTeam": "Netherlands", "awayTeam": "Morocco", "date": "2026-06-29 23:00", "status": "SCHEDULED"},
+        {"homeTeam": "England", "awayTeam": "DR Congo", "date": "2026-06-30 01:00", "status": "SCHEDULED"},
+        {"homeTeam": "Ivory Coast", "awayTeam": "Norway", "date": "2026-06-30 20:00", "status": "SCHEDULED"},
+        {"homeTeam": "France", "awayTeam": "Sweden", "date": "2026-06-30 23:00", "status": "SCHEDULED"},
+        {"homeTeam": "Mexico", "awayTeam": "Ecuador", "date": "2026-06-30 02:00", "status": "SCHEDULED"},
+        {"homeTeam": "Belgium", "awayTeam": "Senegal", "date": "2026-06-30 04:00", "status": "SCHEDULED"}
     ],
     "PL": [
-        {"homeTeam": "Arsenal", "awayTeam": "Chelsea", "date": "2026-06-20 12:30", "status": "SCHEDULED"},
-        {"homeTeam": "Manchester City", "awayTeam": "Manchester United", "date": "2026-06-20 15:00", "status": "SCHEDULED"},
-        {"homeTeam": "Liverpool", "awayTeam": "Everton", "date": "2026-06-20 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Tottenham Hotspur", "awayTeam": "West Ham United", "date": "2026-06-21 14:00", "status": "SCHEDULED"},
-        {"homeTeam": "Newcastle United", "awayTeam": "Aston Villa", "date": "2026-06-21 16:30", "status": "SCHEDULED"}
+        {"homeTeam": "Arsenal", "awayTeam": "Chelsea", "date": "2026-06-28 12:30", "status": "SCHEDULED"},
+        {"homeTeam": "Manchester City", "awayTeam": "Manchester United", "date": "2026-06-28 15:00", "status": "SCHEDULED"},
+        {"homeTeam": "Liverpool", "awayTeam": "Everton", "date": "2026-06-28 17:30", "status": "SCHEDULED"},
+        {"homeTeam": "Tottenham Hotspur", "awayTeam": "West Ham United", "date": "2026-06-29 14:00", "status": "SCHEDULED"},
+        {"homeTeam": "Newcastle United", "awayTeam": "Aston Villa", "date": "2026-06-29 16:30", "status": "SCHEDULED"}
     ],
     "PD": [
-        {"homeTeam": "Real Madrid", "awayTeam": "Barcelona", "date": "2026-06-20 20:00", "status": "SCHEDULED"},
-        {"homeTeam": "Atletico Madrid", "awayTeam": "Sevilla", "date": "2026-06-20 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Real Sociedad", "awayTeam": "Athletic Club", "date": "2026-06-21 15:00", "status": "SCHEDULED"},
-        {"homeTeam": "Real Betis", "awayTeam": "Valencia", "date": "2026-06-21 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Villarreal", "awayTeam": "Osasuna", "date": "2026-06-21 20:00", "status": "SCHEDULED"}
+        {"homeTeam": "Real Madrid", "awayTeam": "Barcelona", "date": "2026-06-28 20:00", "status": "SCHEDULED"},
+        {"homeTeam": "Atletico Madrid", "awayTeam": "Sevilla", "date": "2026-06-28 17:30", "status": "SCHEDULED"},
+        {"homeTeam": "Real Sociedad", "awayTeam": "Athletic Club", "date": "2026-06-29 15:00", "status": "SCHEDULED"},
+        {"homeTeam": "Real Betis", "awayTeam": "Valencia", "date": "2026-06-29 17:30", "status": "SCHEDULED"},
+        {"homeTeam": "Villarreal", "awayTeam": "Osasuna", "date": "2026-06-29 20:00", "status": "SCHEDULED"}
     ],
     "BL1": [
-        {"homeTeam": "Bayern Munich", "awayTeam": "Borussia Dortmund", "date": "2026-06-20 14:30", "status": "SCHEDULED"},
-        {"homeTeam": "Bayer Leverkusen", "awayTeam": "RB Leipzig", "date": "2026-06-20 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Eintracht Frankfurt", "awayTeam": "VfB Stuttgart", "date": "2026-06-21 13:30", "status": "SCHEDULED"},
-        {"homeTeam": "Borussia Mönchengladbach", "awayTeam": "Werder Bremen", "date": "2026-06-21 16:00", "status": "SCHEDULED"}
+        {"homeTeam": "Bayern Munich", "awayTeam": "Borussia Dortmund", "date": "2026-06-28 14:30", "status": "SCHEDULED"},
+        {"homeTeam": "Bayer Leverkusen", "awayTeam": "RB Leipzig", "date": "2026-06-28 17:30", "status": "SCHEDULED"},
+        {"homeTeam": "Eintracht Frankfurt", "awayTeam": "VfB Stuttgart", "date": "2026-06-29 13:30", "status": "SCHEDULED"},
+        {"homeTeam": "Borussia Mönchengladbach", "awayTeam": "Werder Bremen", "date": "2026-06-29 16:00", "status": "SCHEDULED"}
     ]
 }
 

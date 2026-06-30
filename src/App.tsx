@@ -26,7 +26,7 @@ const AppContent: React.FC = () => {
   // Filter predictions based on subtab (Today/Tomorrow/Day After), selected League, and selected Risk Profile
   const filteredPredictions = mockPredictions.filter((match) => {
     const matchesTab = match.dateCategory === locksSubTab;
-    const matchesLeague = selectedLeague === 'All Leagues' || match.league === selectedLeague;
+    const matchesLeague = selectedLeague === 'All Leagues' || match.league.includes(selectedLeague);
     const matchesRisk = 
       selectedRiskProfile === 'all' ||
       (selectedRiskProfile === 'safe' && match.riskLevel === 'Safe') ||

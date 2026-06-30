@@ -91,18 +91,46 @@ interface BaseMatchPrediction {
 }
 
 const basePredictions: BaseMatchPrediction[] = [
-  // ==================== TODAY'S LOCKS (Wednesday, June 24, 2026) ====================
+  // ==================== TODAY'S LOCKS (Sunday, June 28, 2026) ====================
   {
     id: 't1',
-    league: 'World Cup • Group B',
-    homeTeam: 'Switzerland',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'South Africa',
     awayTeam: 'Canada',
-    timeStr: '20:00',
+    timeStr: '19:00',
     offsetDays: 0,
     market: 'Over 1.5 Goals',
     marketCode: 'O1.5',
+    confidence: 94,
+    suggestedOdds: '1.25 - 1.35',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'today',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 92 },
+      { name: 'Predictz.com', agree: true, confidence: 94 },
+      { name: 'GameGod Poisson', agree: true, confidence: 96 },
+      { name: 'BetBetter AI', agree: true, confidence: 93 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 94 }
+    ],
+    historicalNotes: [
+      'South Africa scored 5 goals and conceded 4 in their group stage matches.',
+      'Canada\'s attacking transition has generated 1.8 expected goals per match.',
+      'Their last head-to-head encounter produced 3 goals.'
+    ]
+  },
+  {
+    id: 't2',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'United States',
+    awayTeam: 'Bosnia and Herzegovina',
+    timeStr: '23:00',
+    offsetDays: 0,
+    market: 'USA Draw No Bet',
+    marketCode: 'USA DNB',
     confidence: 93,
-    suggestedOdds: '1.22 - 1.30',
+    suggestedOdds: '1.30 - 1.42',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'today',
@@ -112,112 +140,25 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Predictz.com', agree: true, confidence: 93 },
       { name: 'GameGod Poisson', agree: true, confidence: 95 },
       { name: 'BetBetter AI', agree: true, confidence: 92 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 93 }
-    ],
-    historicalNotes: [
-      'Both Switzerland and Canada have scored in each of their opening World Cup group games.',
-      'Switzerland averages 2.1 goals per match in competitive tournament fixtures.',
-      'Canada\'s attacking press has generated over 12 shots in each of their last 3 games.'
-    ]
-  },
-  {
-    id: 't2',
-    league: 'World Cup • Group C',
-    homeTeam: 'Scotland',
-    awayTeam: 'Brazil',
-    timeStr: '23:00',
-    offsetDays: 0,
-    market: 'Brazil Draw No Bet',
-    marketCode: 'BRA DNB',
-    confidence: 94,
-    suggestedOdds: '1.40 - 1.52',
-    consensusRatio: '5/5',
-    consensusCount: 5,
-    dateCategory: 'today',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 93 },
-      { name: 'Predictz.com', agree: true, confidence: 94 },
-      { name: 'GameGod Poisson', agree: true, confidence: 96 },
-      { name: 'BetBetter AI', agree: true, confidence: 92 },
       { name: 'Our Ensemble Model', agree: true, confidence: 94 }
     ],
     historicalNotes: [
-      'Brazil have not lost a World Cup group stage match since 1998.',
-      'Scotland have yet to beat a top-10 FIFA ranked nation in competitive football.',
-      'Brazil\'s attacking unit is averaging 2.5 goals per match at this tournament.'
-    ]
-  },
-  {
-    id: 't3',
-    league: 'World Cup • Group A',
-    homeTeam: 'Czechia',
-    awayTeam: 'Mexico',
-    timeStr: '01:00',
-    offsetDays: 1,
-    market: 'Over 2.5 Goals',
-    marketCode: 'O2.5',
-    confidence: 86,
-    suggestedOdds: '1.80 - 1.95',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'today',
-    riskLevel: 'Value',
-    valueEdge: '+13.2% EV Edge',
-    riskMitigation: 'Both teams need a result — an open, high-tempo game with mutual goal-scoring intent is expected.',
-    riskAnalysis: 'Value Play: Both teams are in a must-win scenario which typically leads to high-tempo, open games averaging over 2.8 goals in similar situations.',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 84 },
-      { name: 'Predictz.com', agree: true, confidence: 86 },
-      { name: 'GameGod Poisson', agree: true, confidence: 88 },
-      { name: 'BetBetter AI', agree: false, confidence: 72 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 86 }
-    ],
-    historicalNotes: [
-      'Mexico has scored in all 3 of their World Cup group stage games this tournament.',
-      'Elimination-pressure fixtures in the World Cup average 3.1 goals per game historically.',
-      'Czechia created 15 chances in their last group match, despite only winning 1-0.'
-    ]
-  },
-  {
-    id: 't4',
-    league: 'World Cup • Group A',
-    homeTeam: 'South Africa',
-    awayTeam: 'Korea Republic',
-    timeStr: '01:00',
-    offsetDays: 1,
-    market: 'Both Teams to Score',
-    marketCode: 'BTTS',
-    confidence: 88,
-    suggestedOdds: '1.72 - 1.85',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'today',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 86 },
-      { name: 'Predictz.com', agree: true, confidence: 88 },
-      { name: 'GameGod Poisson', agree: true, confidence: 90 },
-      { name: 'BetBetter AI', agree: false, confidence: 74 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 88 }
-    ],
-    historicalNotes: [
-      'South Africa have scored in every game of this tournament and need a win to advance.',
-      'Korea Republic have scored in 7 of their last 9 international matches.',
-      'Both teams have conceded in all of their group stage fixtures.'
+      'USA is playing in front of a home crowd at SoFi Stadium in Los Angeles.',
+      'Bosnia and Herzegovina qualified as one of the best third-placed teams but conceded 6 goals in groups.',
+      'USA remains unbeaten in knockout fixtures on home soil since 2015.'
     ]
   },
 
-  // ==================== TOMORROW'S LOCKS (Thursday, June 25, 2026) ====================
+  // ==================== TOMORROW'S LOCKS (Monday, June 29, 2026) ====================
   {
-    id: 'tom1',
-    league: 'World Cup • Group E',
-    homeTeam: 'Ecuador',
-    awayTeam: 'Germany',
-    timeStr: '21:00',
+    id: 't3',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'Brazil',
+    awayTeam: 'Japan',
+    timeStr: '17:00',
     offsetDays: 1,
-    market: 'Germany Draw No Bet',
-    marketCode: 'GER DNB',
+    market: 'Brazil Draw No Bet',
+    marketCode: 'BRA DNB',
     confidence: 95,
     suggestedOdds: '1.38 - 1.48',
     consensusRatio: '5/5',
@@ -232,53 +173,50 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 95 }
     ],
     historicalNotes: [
-      'Germany have not lost a FIFA World Cup group stage match since 2018.',
-      'Ecuador have been susceptible to high-press transitions, conceding 1.9 goals per game.',
-      'Germany\'s xG this tournament is 2.6, the third highest of any team remaining.'
+      'Brazil won their group comfortably, averaging 2.4 expected goals per game.',
+      'Japan has conceded in all three of their group games against high-press opposition.',
+      'Brazil has never failed to progress from the first knockout round in the modern World Cup format.'
     ]
   },
   {
-    id: 'tom2',
-    league: 'World Cup • Group D',
-    homeTeam: 'Türkiye',
-    awayTeam: 'USA',
-    timeStr: '02:00',
-    offsetDays: 2,
-    market: 'Over 2.5 Goals',
-    marketCode: 'O2.5',
-    confidence: 87,
-    suggestedOdds: '1.88 - 2.02',
-    consensusRatio: '4/5',
-    consensusCount: 4,
+    id: 't4',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'Germany',
+    awayTeam: 'Paraguay',
+    timeStr: '20:30',
+    offsetDays: 1,
+    market: 'Germany to Win',
+    marketCode: 'GER Win',
+    confidence: 96,
+    suggestedOdds: '1.40 - 1.50',
+    consensusRatio: '5/5',
+    consensusCount: 5,
     dateCategory: 'tomorrow',
-    riskLevel: 'Value',
-    valueEdge: '+10.8% EV Edge',
-    riskMitigation: 'USA\'s pace on the counter and Turkey\'s aggressive high defensive line create mutual scoring opportunities.',
-    riskAnalysis: 'Value Play: Bookmakers price Over 2.5 at 46% implied probability. Both sides have open defensive systems in tournament play.',
+    riskLevel: 'Safe',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 85 },
-      { name: 'Predictz.com', agree: true, confidence: 87 },
-      { name: 'GameGod Poisson', agree: true, confidence: 89 },
-      { name: 'BetBetter AI', agree: false, confidence: 73 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 87 }
+      { name: 'Forebet.com', agree: true, confidence: 94 },
+      { name: 'Predictz.com', agree: true, confidence: 96 },
+      { name: 'GameGod Poisson', agree: true, confidence: 97 },
+      { name: 'BetBetter AI', agree: true, confidence: 94 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 96 }
     ],
     historicalNotes: [
-      'USA have scored in every game and conceded in 2 of 3 group stage games.',
-      'Türkiye\'s last 4 competitive matches have all produced Over 2.5 goals.',
-      'High-pressure elimination stakes typically produce an additional 0.4 goals per game.'
+      'Germany scored 8 goals in the group stage, exhibiting the highest shot conversion rate.',
+      'Paraguay kept only one clean sheet in a defensively fragile group stage run.',
+      'Germany has won 7 of their last 9 knockout matches against South American nations.'
     ]
   },
   {
-    id: 'tom3',
-    league: 'World Cup • Group F',
-    homeTeam: 'Japan',
-    awayTeam: 'Sweden',
-    timeStr: '00:00',
-    offsetDays: 2,
-    market: 'Japan Draw No Bet',
-    marketCode: 'JPN DNB',
+    id: 'tom1',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'Netherlands',
+    awayTeam: 'Morocco',
+    timeStr: '23:00',
+    offsetDays: 1,
+    market: 'Over 1.5 Goals',
+    marketCode: 'O1.5',
     confidence: 91,
-    suggestedOdds: '1.55 - 1.65',
+    suggestedOdds: '1.28 - 1.38',
     consensusRatio: '4/5',
     consensusCount: 4,
     dateCategory: 'tomorrow',
@@ -287,138 +225,26 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Forebet.com', agree: true, confidence: 89 },
       { name: 'Predictz.com', agree: true, confidence: 91 },
       { name: 'GameGod Poisson', agree: true, confidence: 93 },
-      { name: 'BetBetter AI', agree: false, confidence: 76 },
+      { name: 'BetBetter AI', agree: false, confidence: 78 },
       { name: 'Our Ensemble Model', agree: true, confidence: 91 }
     ],
     historicalNotes: [
-      'Japan have won their last 5 competitive matches from a winning position.',
-      'Sweden have struggled against Asian opposition, conceding 1.7 goals on average.',
-      'Japan\'s high-press system creates 2+ high-quality chances per half consistently.'
-    ]
-  },
-  {
-    id: 'tom4',
-    league: 'World Cup • Group F',
-    homeTeam: 'Tunisia',
-    awayTeam: 'Netherlands',
-    timeStr: '00:00',
-    offsetDays: 2,
-    market: 'Netherlands Over 1.5 Goals',
-    marketCode: 'NED O1.5',
-    confidence: 94,
-    suggestedOdds: '1.30 - 1.40',
-    consensusRatio: '5/5',
-    consensusCount: 5,
-    dateCategory: 'tomorrow',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 92 },
-      { name: 'Predictz.com', agree: true, confidence: 94 },
-      { name: 'GameGod Poisson', agree: true, confidence: 96 },
-      { name: 'BetBetter AI', agree: true, confidence: 92 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 94 }
-    ],
-    historicalNotes: [
-      'Netherlands have scored 2+ goals in each of their last 5 World Cup group stage games.',
-      'Tunisia have conceded in 8 of their last 9 international matches.',
-      'Netherlands\' attack has been dominant, averaging 2.8 xG per 90 minutes this tournament.'
+      'Netherlands scored 2+ goals in each of their group stage matches.',
+      'Morocco scored in 8 of their last 9 international matches, showing consistent form.',
+      'Both sides average over 12 shots per game in this tournament.'
     ]
   },
 
-  // ==================== DAY AFTER TOMORROW'S LOCKS (Friday, June 26, 2026) ====================
+  // ==================== DAY AFTER TOMORROW'S LOCKS (Tuesday, June 30, 2026) ====================
   {
-    id: 'dat1',
-    league: 'World Cup • Group I',
-    homeTeam: 'Norway',
-    awayTeam: 'France',
-    timeStr: '20:00',
+    id: 'tom2',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'England',
+    awayTeam: 'DR Congo',
+    timeStr: '01:00',
     offsetDays: 2,
-    market: 'Both Teams to Score',
-    marketCode: 'BTTS',
-    confidence: 89,
-    suggestedOdds: '1.68 - 1.80',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'dayAfter',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 87 },
-      { name: 'Predictz.com', agree: true, confidence: 89 },
-      { name: 'GameGod Poisson', agree: true, confidence: 91 },
-      { name: 'BetBetter AI', agree: false, confidence: 74 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 89 }
-    ],
-    historicalNotes: [
-      'Haaland has scored in all 3 of Norway\'s group stage games.',
-      'France have conceded in 2 of their last 3 competitive matches.',
-      'Norway have scored in every game but also conceded in all 3 group stage games.'
-    ]
-  },
-  {
-    id: 'dat2',
-    league: 'World Cup • Group I',
-    homeTeam: 'Senegal',
-    awayTeam: 'Iraq',
-    timeStr: '20:00',
-    offsetDays: 2,
-    market: 'Senegal to Win',
-    marketCode: 'SEN Win',
-    confidence: 93,
-    suggestedOdds: '1.42 - 1.52',
-    consensusRatio: '5/5',
-    consensusCount: 5,
-    dateCategory: 'dayAfter',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 91 },
-      { name: 'Predictz.com', agree: true, confidence: 93 },
-      { name: 'GameGod Poisson', agree: true, confidence: 95 },
-      { name: 'BetBetter AI', agree: true, confidence: 91 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 93 }
-    ],
-    historicalNotes: [
-      'Senegal are unbeaten in their last 9 international fixtures.',
-      'Iraq have conceded 2+ goals in each of their last 4 competitive games.',
-      'Senegal\'s Sadio Mané is in prolific form, scoring 4 goals in 3 group stage games.'
-    ]
-  },
-  {
-    id: 'dat3',
-    league: 'World Cup • Group G',
-    homeTeam: 'Egypt',
-    awayTeam: 'IR Iran',
-    timeStr: '04:00',
-    offsetDays: 2,
-    market: 'Over 1.5 Goals',
-    marketCode: 'O1.5',
-    confidence: 90,
-    suggestedOdds: '1.35 - 1.45',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'dayAfter',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 88 },
-      { name: 'Predictz.com', agree: true, confidence: 90 },
-      { name: 'GameGod Poisson', agree: true, confidence: 92 },
-      { name: 'BetBetter AI', agree: false, confidence: 77 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 90 }
-    ],
-    historicalNotes: [
-      'Egypt have scored in all 3 of their group stage matches and need a win to advance.',
-      'Iran have conceded 1.6 goals per game in competitive matches this year.',
-      'Historical Egypt vs Iran matchups average 2.4 goals per game.'
-    ]
-  },
-  {
-    id: 'dat4',
-    league: 'World Cup • Group G',
-    homeTeam: 'New Zealand',
-    awayTeam: 'Belgium',
-    timeStr: '04:00',
-    offsetDays: 2,
-    market: 'Belgium Draw No Bet',
-    marketCode: 'BEL DNB',
+    market: 'England to Win',
+    marketCode: 'ENG Win',
     confidence: 95,
     suggestedOdds: '1.30 - 1.40',
     consensusRatio: '5/5',
@@ -428,14 +254,132 @@ const basePredictions: BaseMatchPrediction[] = [
     sources: [
       { name: 'Forebet.com', agree: true, confidence: 93 },
       { name: 'Predictz.com', agree: true, confidence: 95 },
-      { name: 'GameGod Poisson', agree: true, confidence: 97 },
-      { name: 'BetBetter AI', agree: true, confidence: 93 },
+      { name: 'GameGod Poisson', agree: true, confidence: 96 },
+      { name: 'BetBetter AI', agree: true, confidence: 92 },
       { name: 'Our Ensemble Model', agree: true, confidence: 95 }
     ],
     historicalNotes: [
-      'Belgium have not lost a World Cup group stage game since 2002.',
-      'New Zealand have won just 1 of their last 11 competitive international fixtures.',
-      'Belgium\'s xG this tournament is 2.4 per match, among the highest in the competition.'
+      'England conceded zero goals in the group stage, showing defensive solidity.',
+      'DR Congo conceded 4 goals against Portugal in their final group match.',
+      'England\'s squad depth is fully fit with no suspension issues.'
+    ]
+  },
+  {
+    id: 'tom3',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'Ivory Coast',
+    awayTeam: 'Norway',
+    timeStr: '20:00',
+    offsetDays: 2,
+    market: 'Both Teams to Score',
+    marketCode: 'BTTS',
+    confidence: 88,
+    suggestedOdds: '1.75 - 1.90',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Value',
+    valueEdge: '+12.4% EV Edge',
+    riskMitigation: 'Both teams possess world-class individual attacking talent but struggle on defensive transitions.',
+    riskAnalysis: 'Value Play: Norway\'s Haaland is in prolific form while Ivory Coast scored in all group stage matches.',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 86 },
+      { name: 'Predictz.com', agree: true, confidence: 88 },
+      { name: 'GameGod Poisson', agree: true, confidence: 90 },
+      { name: 'BetBetter AI', agree: false, confidence: 74 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 88 }
+    ],
+    historicalNotes: [
+      'Erling Haaland has scored in all 3 of Norway\'s group stage fixtures.',
+      'Ivory Coast averaged 1.7 goals per match during their qualifying campaigns.',
+      'Norway conceded in all 3 of their group games against weaker opponents.'
+    ]
+  },
+  {
+    id: 'tom4',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'France',
+    awayTeam: 'Sweden',
+    timeStr: '23:00',
+    offsetDays: 2,
+    market: 'France Draw No Bet',
+    marketCode: 'FRA DNB',
+    confidence: 94,
+    suggestedOdds: '1.32 - 1.42',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 92 },
+      { name: 'Predictz.com', agree: true, confidence: 94 },
+      { name: 'GameGod Poisson', agree: true, confidence: 96 },
+      { name: 'BetBetter AI', agree: true, confidence: 91 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 94 }
+    ],
+    historicalNotes: [
+      'France remains unbeaten against Sweden in their last 6 head-to-head fixtures.',
+      'Kylian Mbappé created 11 scoring chances in the group stage.',
+      'Sweden struggled in defensive transition against counter-attacks during groups.'
+    ]
+  },
+  {
+    id: 'dat1',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'Mexico',
+    awayTeam: 'Ecuador',
+    timeStr: '02:00',
+    offsetDays: 2,
+    market: 'Over 2.5 Goals',
+    marketCode: 'O2.5',
+    confidence: 87,
+    suggestedOdds: '1.85 - 2.00',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Value',
+    valueEdge: '+11.2% EV Edge',
+    riskMitigation: 'High-intensity continental rivalry with open offensive styles for both teams.',
+    riskAnalysis: 'Value Play: Implied probability is set at 47% by bookmakers, but our consensus model evaluates it at 58%.',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 85 },
+      { name: 'Predictz.com', agree: true, confidence: 87 },
+      { name: 'GameGod Poisson', agree: true, confidence: 89 },
+      { name: 'BetBetter AI', agree: false, confidence: 73 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 87 }
+    ],
+    historicalNotes: [
+      'Mexico\'s group games averaged 2.8 total goals per match.',
+      'Ecuador scored 5 goals in the group stage but conceded 4.',
+      'Their last 3 competitive meetings all finished with 3 or more goals scored.'
+    ]
+  },
+  {
+    id: 'dat2',
+    league: 'World Cup • Round of 32',
+    homeTeam: 'Belgium',
+    awayTeam: 'Senegal',
+    timeStr: '04:00',
+    offsetDays: 2,
+    market: 'Belgium Draw No Bet',
+    marketCode: 'BEL DNB',
+    confidence: 92,
+    suggestedOdds: '1.35 - 1.45',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 90 },
+      { name: 'Predictz.com', agree: true, confidence: 92 },
+      { name: 'GameGod Poisson', agree: true, confidence: 94 },
+      { name: 'BetBetter AI', agree: false, confidence: 77 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 92 }
+    ],
+    historicalNotes: [
+      'Belgium remained unbeaten in their group stage campaign, conceding only 1 goal.',
+      'Senegal\'s squad is missing two key defensive starters due to card accumulation.',
+      'Belgium\'s xG of 2.1 per match is one of the highest in the tournament.'
     ]
   }
 ];
