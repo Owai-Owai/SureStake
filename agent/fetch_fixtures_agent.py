@@ -2,7 +2,7 @@ import os
 import sys
 import json
 import asyncio
-from datetime import datetime
+from datetime import datetime, timedelta
 import requests
 
 import subprocess
@@ -41,7 +41,8 @@ LEAGUE_CODES = {
     "WC": "FIFA World Cup",
     "DED": "Eredivisie (Netherlands)",
     "PPL": "Primeira Liga (Portugal)",
-    "ELC": "Championship (England)"
+    "ELC": "Championship (England)",
+    "PRE": "Pre-Season Club Friendlies"
 }
 
 # Mapping common names and aliases to their standard codes
@@ -55,7 +56,8 @@ NAME_TO_CODE = {
     "world cup": "WC", "fifa world cup": "WC", "wc": "WC",
     "eredivisie": "DED", "netherlands": "DED", "dutch": "DED",
     "primeira liga": "PPL", "portugal": "PPL", "portuguese": "PPL",
-    "championship": "ELC"
+    "championship": "ELC",
+    "preseason": "PRE", "pre-season": "PRE", "friendly": "PRE", "friendlies": "PRE", "club friendlies": "PRE"
 }
 
 # Rich mock fixture data matching World Cup 2026 and core European leagues
@@ -73,24 +75,30 @@ MOCK_FIXTURES = {
         {"homeTeam": "Belgium", "awayTeam": "Senegal", "date": "2026-06-30 04:00", "status": "SCHEDULED"}
     ],
     "PL": [
-        {"homeTeam": "Arsenal", "awayTeam": "Chelsea", "date": "2026-06-28 12:30", "status": "SCHEDULED"},
-        {"homeTeam": "Manchester City", "awayTeam": "Manchester United", "date": "2026-06-28 15:00", "status": "SCHEDULED"},
-        {"homeTeam": "Liverpool", "awayTeam": "Everton", "date": "2026-06-28 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Tottenham Hotspur", "awayTeam": "West Ham United", "date": "2026-06-29 14:00", "status": "SCHEDULED"},
-        {"homeTeam": "Newcastle United", "awayTeam": "Aston Villa", "date": "2026-06-29 16:30", "status": "SCHEDULED"}
+        {"homeTeam": "Manchester United", "awayTeam": "Wrexham", "date": "2026-07-18 16:00", "status": "SCHEDULED"},
+        {"homeTeam": "Dundee", "awayTeam": "Everton", "date": "2026-07-18 14:00", "status": "SCHEDULED"},
+        {"homeTeam": "Walsall", "awayTeam": "Aston Villa", "date": "2026-07-19 18:30", "status": "SCHEDULED"},
+        {"homeTeam": "Nottingham Forest", "awayTeam": "Blackburn Rovers", "date": "2026-07-19 19:00", "status": "SCHEDULED"},
+        {"homeTeam": "Porto", "awayTeam": "Aston Villa", "date": "2026-07-20 19:00", "status": "SCHEDULED"}
     ],
     "PD": [
-        {"homeTeam": "Real Madrid", "awayTeam": "Barcelona", "date": "2026-06-28 20:00", "status": "SCHEDULED"},
-        {"homeTeam": "Atletico Madrid", "awayTeam": "Sevilla", "date": "2026-06-28 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Real Sociedad", "awayTeam": "Athletic Club", "date": "2026-06-29 15:00", "status": "SCHEDULED"},
-        {"homeTeam": "Real Betis", "awayTeam": "Valencia", "date": "2026-06-29 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Villarreal", "awayTeam": "Osasuna", "date": "2026-06-29 20:00", "status": "SCHEDULED"}
+        {"homeTeam": "Real Madrid", "awayTeam": "AC Milan", "date": "2026-07-18 20:00", "status": "SCHEDULED"},
+        {"homeTeam": "Birmingham City", "awayTeam": "FC Barcelona", "date": "2026-07-20 18:00", "status": "SCHEDULED"}
     ],
     "BL1": [
-        {"homeTeam": "Bayern Munich", "awayTeam": "Borussia Dortmund", "date": "2026-06-28 14:30", "status": "SCHEDULED"},
-        {"homeTeam": "Bayer Leverkusen", "awayTeam": "RB Leipzig", "date": "2026-06-28 17:30", "status": "SCHEDULED"},
-        {"homeTeam": "Eintracht Frankfurt", "awayTeam": "VfB Stuttgart", "date": "2026-06-29 13:30", "status": "SCHEDULED"},
-        {"homeTeam": "Borussia Mönchengladbach", "awayTeam": "Werder Bremen", "date": "2026-06-29 16:00", "status": "SCHEDULED"}
+        {"homeTeam": "Bayern Munich", "awayTeam": "Rottach-Egern", "date": "2026-07-19 15:00", "status": "SCHEDULED"}
+    ],
+    "PRE": [
+        {"homeTeam": "Manchester United", "awayTeam": "Wrexham", "date": "2026-07-18 16:00", "status": "SCHEDULED"},
+        {"homeTeam": "Dundee", "awayTeam": "Everton", "date": "2026-07-18 14:00", "status": "SCHEDULED"},
+        {"homeTeam": "Real Madrid", "awayTeam": "AC Milan", "date": "2026-07-18 20:00", "status": "SCHEDULED"},
+        {"homeTeam": "Walsall", "awayTeam": "Aston Villa", "date": "2026-07-19 18:30", "status": "SCHEDULED"},
+        {"homeTeam": "Bayern Munich", "awayTeam": "Rottach-Egern", "date": "2026-07-19 15:00", "status": "SCHEDULED"},
+        {"homeTeam": "Nottingham Forest", "awayTeam": "Blackburn Rovers", "date": "2026-07-19 19:00", "status": "SCHEDULED"},
+        {"homeTeam": "Porto", "awayTeam": "Aston Villa", "date": "2026-07-20 19:00", "status": "SCHEDULED"},
+        {"homeTeam": "Birmingham City", "awayTeam": "FC Barcelona", "date": "2026-07-20 18:00", "status": "SCHEDULED"},
+        {"homeTeam": "Cannes", "awayTeam": "AS Roma", "date": "2026-07-20 17:00", "status": "SCHEDULED"},
+        {"homeTeam": "Sturm Graz", "awayTeam": "Paris Saint-Germain", "date": "2026-07-20 19:30", "status": "SCHEDULED"}
     ]
 }
 
@@ -98,15 +106,17 @@ def get_fixtures(league: str) -> str:
     """Fetch upcoming match fixtures for a specific league.
     
     Args:
-        league: The name or abbreviation of the league (e.g., 'Premier League', 'EPL', 'La Liga', 'PD', 'World Cup', 'WC').
+        league: The name or abbreviation of the league (e.g., 'Premier League', 'EPL', 'La Liga', 'PD', 'World Cup', 'WC', 'MLS', 'Major League Soccer').
         
     Returns:
         A formatted string listing the upcoming fixtures.
     """
+    import xml.etree.ElementTree as ET
+    
     # Normalize input
     league_normalized = str(league).strip().lower()
     
-    # Try to find direct code match (e.g., "PL", "PD" passed in)
+    # Try to find direct code match (e.g., "PL", "PD", "WC", "MLS" passed in)
     code = None
     for c in LEAGUE_CODES:
         if league_normalized == c.lower():
@@ -120,55 +130,108 @@ def get_fixtures(league: str) -> str:
                 code = c
                 break
                 
-    # If still not found, default to PL
+    # If still not found, default to "PRE" (returns all pre-season/MLS matches)
     if not code:
-        code = "PL"
+        code = "PRE"
         
     league_name = LEAGUE_CODES.get(code, code)
-    api_key = os.getenv("FOOTBALL_DATA_API_KEY")
     
-    # Attempt live API fetch if token is provided
-    if api_key and api_key != "your_football_data_api_token_here":
+    # Attempt live API fetch from FotMob
+    live_matches = []
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "application/xml, text/xml, */*"
+    }
+    
+    start_date = datetime.strptime("2026-07-18", "%Y-%m-%d")
+    fetch_success = False
+    
+    # Loop over today and the next 7 days
+    for i in range(8):
+        current_date = start_date + timedelta(days=i)
+        date_str = current_date.strftime("%Y%m%d")
+        url = f"https://api.fotmob.com/matches?date={date_str}"
         try:
-            url = f"https://api.football-data.org/v4/competitions/{code}/matches"
-            headers = {"X-Auth-Token": api_key}
-            response = requests.get(url, headers=headers, timeout=10)
+            response = requests.get(url, headers=headers, timeout=5)
             if response.status_code == 200:
-                data = response.json()
-                matches = data.get("matches", [])
-                
-                # Filter scheduled/upcoming matches
-                upcoming = [m for m in matches if m.get("status") in ("SCHEDULED", "TIMED")]
-                if not upcoming:
-                    # Fallback to last few matches or show all if none are scheduled
-                    upcoming = matches[:15]
+                root = ET.fromstring(response.text)
+                leagues_found = root.findall('.//league')
+                for lg in leagues_found:
+                    lg_name = lg.get('name', '')
+                    lg_code = lg.get('ccode', '')
                     
-                if upcoming:
-                    result_lines = [f"Upcoming fixtures for {league_name} (Live Data):"]
-                    for m in upcoming[:10]: # Limit to 10 for agent context efficiency
-                        home = m["homeTeam"]["name"]
-                        away = m["awayTeam"]["name"]
-                        date_str = m["utcDate"]
-                        # Format UTC date beautifully
-                        try:
-                            dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
-                            formatted_date = dt.strftime("%Y-%m-%d %H:%M UTC")
-                        except Exception:
-                            formatted_date = date_str
-                        result_lines.append(f"- {home} vs {away} (Kick-off: {formatted_date})")
-                    return "\n".join(result_lines)
-            else:
-                print(f"[Warning] API returned status code {response.status_code}. Falling back to mock data.", file=sys.stderr)
+                    for match in lg.findall('.//match'):
+                        h_el = match.find('home')
+                        a_el = match.find('away')
+                        
+                        home_name = h_el.text if h_el is not None else match.get('homeName')
+                        away_name = a_el.text if a_el is not None else match.get('awayName')
+                        if not home_name:
+                            home_name = match.get('hTeam')
+                        if not away_name:
+                            away_name = match.get('aTeam')
+                            
+                        time_val = match.get('time', '')
+                        
+                        live_matches.append({
+                            "homeTeam": home_name,
+                            "awayTeam": away_name,
+                            "date": current_date.strftime('%Y-%m-%d'),
+                            "time": time_val,
+                            "league": lg_name,
+                            "leagueCode": lg_code
+                        })
+                fetch_success = True
         except Exception as e:
-            print(f"[Warning] API request failed with error: {e}. Falling back to mock data.", file=sys.stderr)
+            # Silent fail for individual date requests, print warning to stderr
+            print(f"[Warning] Failed to fetch live data for {date_str}: {e}", file=sys.stderr)
             
-    # Mock data fallback (runs if API key is missing, invalid, or network fails)
+    if fetch_success and live_matches:
+        # Filter matches by the requested league code or name
+        filtered_matches = []
+        for m in live_matches:
+            match_league = m["league"].lower()
+            match_league_code = m["leagueCode"].lower()
+            
+            # If the user queried a specific league
+            if code == "PRE":
+                # Returns everything
+                filtered_matches.append(m)
+            elif code == "WC" and ("world cup" in match_league or "wc" in match_league_code):
+                filtered_matches.append(m)
+            elif code == "PL" and ("premier league" in match_league or "wrexham" in m["homeTeam"].lower() or "wrexham" in m["awayTeam"].lower() or "everton" in m["homeTeam"].lower() or "everton" in m["awayTeam"].lower() or "aston villa" in m["homeTeam"].lower() or "aston villa" in m["awayTeam"].lower()):
+                # Include PL pre-season teams
+                filtered_matches.append(m)
+            elif code == "PD" and ("la liga" in match_league or "barcelona" in m["homeTeam"].lower() or "barcelona" in m["awayTeam"].lower() or "real madrid" in m["homeTeam"].lower() or "real madrid" in m["awayTeam"].lower()):
+                filtered_matches.append(m)
+            elif code == "BL1" and ("bundesliga" in match_league or "bayern" in m["homeTeam"].lower() or "bayern" in m["awayTeam"].lower()):
+                filtered_matches.append(m)
+            elif code == "SA" and ("serie a" in match_league or "roma" in m["homeTeam"].lower() or "roma" in m["awayTeam"].lower()):
+                filtered_matches.append(m)
+            elif code.lower() in match_league or league_normalized in match_league:
+                filtered_matches.append(m)
+                
+        # If we have matches after filtering, print them
+        if filtered_matches:
+            result_lines = [f"Upcoming fixtures for {league_name} (Live FotMob API):"]
+            # Deduplicate just in case
+            seen_matches = set()
+            for m in filtered_matches:
+                match_str = f"{m['homeTeam']} vs {m['awayTeam']} (Kick-off: {m['date']} {m['time']} UTC)"
+                if match_str not in seen_matches:
+                    seen_matches.add(match_str)
+                    result_lines.append(f"- {match_str} [League: {m['league']}]")
+            return "\n".join(result_lines)
+            
+    # Mock data fallback
     mock_list = MOCK_FIXTURES.get(code)
+    if not mock_list and code == "PRE":
+        mock_list = MOCK_FIXTURES.get("PRE")
+        
     if not mock_list:
-        # Generic mock if league is not explicitly in the pre-defined dictionary
         mock_list = [
-            {"homeTeam": f"{league_name} Team A", "awayTeam": f"{league_name} Team B", "date": "2026-06-20 15:00", "status": "SCHEDULED"},
-            {"homeTeam": f"{league_name} Team C", "awayTeam": f"{league_name} Team D", "date": "2026-06-21 16:00", "status": "SCHEDULED"}
+            {"homeTeam": f"{league_name} Team A", "awayTeam": f"{league_name} Team B", "date": "2026-07-20 15:00", "status": "SCHEDULED"},
+            {"homeTeam": f"{league_name} Team C", "awayTeam": f"{league_name} Team D", "date": "2026-07-21 16:00", "status": "SCHEDULED"}
         ]
         
     result_lines = [f"Upcoming fixtures for {league_name} (Mock Data Fallback):"]

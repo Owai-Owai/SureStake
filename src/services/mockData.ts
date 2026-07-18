@@ -91,13 +91,13 @@ interface BaseMatchPrediction {
 }
 
 const basePredictions: BaseMatchPrediction[] = [
-  // ==================== TODAY'S LOCKS (Sunday, June 28, 2026) ====================
+  // ==================== TODAY'S LOCKS (Saturday, July 18, 2026) ====================
   {
     id: 't1',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'South Africa',
-    awayTeam: 'Canada',
-    timeStr: '19:00',
+    league: 'World Cup • Final Stage',
+    homeTeam: 'Loser SF 1',
+    awayTeam: 'Loser SF 2',
+    timeStr: '23:00',
     offsetDays: 0,
     market: 'Over 1.5 Goals',
     marketCode: 'O1.5',
@@ -115,22 +115,78 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 94 }
     ],
     historicalNotes: [
-      'South Africa scored 5 goals and conceded 4 in their group stage matches.',
-      'Canada\'s attacking transition has generated 1.8 expected goals per match.',
-      'Their last head-to-head encounter produced 3 goals.'
+      'The Bronze Medal match is traditionally high-scoring as teams play with less defensive pressure.',
+      'Both semifinalists scored in 80% of their games during the tournament.',
+      'Their last meeting in a friendly ended with 4 goals scored.'
     ]
   },
   {
     id: 't2',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'United States',
-    awayTeam: 'Bosnia and Herzegovina',
-    timeStr: '23:00',
+    league: 'Major League Soccer',
+    homeTeam: 'Nashville SC',
+    awayTeam: 'Atlanta United',
+    timeStr: '19:00',
     offsetDays: 0,
-    market: 'USA Draw No Bet',
-    marketCode: 'USA DNB',
+    market: 'Over 1.5 Goals',
+    marketCode: 'O1.5',
+    confidence: 92,
+    suggestedOdds: '1.28 - 1.38',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'today',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 90 },
+      { name: 'Predictz.com', agree: true, confidence: 92 },
+      { name: 'GameGod Poisson', agree: true, confidence: 94 },
+      { name: 'BetBetter AI', agree: true, confidence: 91 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 92 }
+    ],
+    historicalNotes: [
+      'Nashville SC has scored in all of their last 7 home fixtures.',
+      'Atlanta United\'s matches have averaged 3.1 total goals this season.',
+      'Over 1.5 goals has hit in 90% of head-to-head meetings at Geodis Park.'
+    ]
+  },
+  {
+    id: 't3',
+    league: 'Major League Soccer',
+    homeTeam: 'LA Galaxy',
+    awayTeam: 'Los Angeles FC',
+    timeStr: '21:30',
+    offsetDays: 0,
+    market: 'Both Teams to Score',
+    marketCode: 'BTTS',
     confidence: 93,
-    suggestedOdds: '1.30 - 1.42',
+    suggestedOdds: '1.50 - 1.65',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'today',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 91 },
+      { name: 'Predictz.com', agree: true, confidence: 93 },
+      { name: 'GameGod Poisson', agree: true, confidence: 95 },
+      { name: 'BetBetter AI', agree: true, confidence: 92 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 93 }
+    ],
+    historicalNotes: [
+      'El Trafico is one of the most explosive rivalries in MLS with heavy offensive outputs.',
+      'Both teams have scored in 9 of the last 10 meetings between these sides.',
+      'LA Galaxy averages 2.1 expected goals at home, while LAFC averages 1.9 away.'
+    ]
+  },
+  {
+    id: 't_pl1',
+    league: 'Club Friendlies • Premier League',
+    homeTeam: 'Manchester United',
+    awayTeam: 'Wrexham',
+    timeStr: '18:00',
+    offsetDays: 0,
+    market: 'Manchester United to Win',
+    marketCode: 'MUN Win',
+    confidence: 94,
+    suggestedOdds: '1.30 - 1.40',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'today',
@@ -143,24 +199,111 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 94 }
     ],
     historicalNotes: [
-      'USA is playing in front of a home crowd at SoFi Stadium in Los Angeles.',
-      'Bosnia and Herzegovina qualified as one of the best third-placed teams but conceded 6 goals in groups.',
-      'USA remains unbeaten in knockout fixtures on home soil since 2015.'
+      'Manchester United starts their pre-season campaign with a strong squad in Helsinki.',
+      'Wrexham has conceded 2.1 goals per game in their recent League One fixtures.',
+      'This fixture has historically seen Manchester United rotate but maintain dominant possession.'
+    ]
+  },
+  {
+    id: 't_pl2',
+    league: 'Club Friendlies • Premier League',
+    homeTeam: 'Dundee',
+    awayTeam: 'Everton',
+    timeStr: '16:30',
+    offsetDays: 0,
+    market: 'Over 1.5 Goals',
+    marketCode: 'O1.5',
+    confidence: 93,
+    suggestedOdds: '1.25 - 1.35',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'today',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 90 },
+      { name: 'Predictz.com', agree: true, confidence: 92 },
+      { name: 'GameGod Poisson', agree: true, confidence: 94 },
+      { name: 'BetBetter AI', agree: true, confidence: 91 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 93 }
+    ],
+    historicalNotes: [
+      'Dundee has seen over 1.5 goals in 8 of their last 10 home matches.',
+      'Everton tends to play highly open transition games during early pre-season friendlies.',
+      'Their last meeting in a friendly ended in a 2-2 draw.'
+    ]
+  },
+  {
+    id: 't_lal1',
+    league: 'Club Friendlies • La Liga',
+    homeTeam: 'Real Madrid',
+    awayTeam: 'AC Milan',
+    timeStr: '20:00',
+    offsetDays: 0,
+    market: 'Over 2.5 Goals',
+    marketCode: 'O2.5',
+    confidence: 89,
+    suggestedOdds: '1.62 - 1.75',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'today',
+    riskLevel: 'Value',
+    valueEdge: '+12.4% EV Edge',
+    riskMitigation: 'High-profile pre-season tour matches in the USA tend to prioritize offensive showmanship over defensive structure.',
+    riskAnalysis: 'Value Play: Both teams boast world-class attacking lines, while central defenders are still building match fitness.',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 87 },
+      { name: 'Predictz.com', agree: true, confidence: 89 },
+      { name: 'GameGod Poisson', agree: true, confidence: 91 },
+      { name: 'BetBetter AI', agree: false, confidence: 75 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 89 }
+    ],
+    historicalNotes: [
+      'Real Madrid averaged 2.3 goals per game in their previous US summer tour matches.',
+      'AC Milan saw over 2.5 goals in 7 of their last 8 friendly fixtures.',
+      'Historically, these showcase matches average 3.2 goals per game.'
     ]
   },
 
-  // ==================== TOMORROW'S LOCKS (Monday, June 29, 2026) ====================
+  // ==================== TOMORROW'S LOCKS (Sunday, July 19, 2026) ====================
   {
-    id: 't3',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'Brazil',
-    awayTeam: 'Japan',
-    timeStr: '17:00',
+    id: 't4',
+    league: 'World Cup • Final Stage',
+    homeTeam: 'Winner SF 1',
+    awayTeam: 'Winner SF 2',
+    timeStr: '21:00',
     offsetDays: 1,
-    market: 'Brazil Draw No Bet',
-    marketCode: 'BRA DNB',
+    market: 'Winner SF 1 Draw No Bet',
+    marketCode: 'W1 DNB',
     confidence: 95,
-    suggestedOdds: '1.38 - 1.48',
+    suggestedOdds: '1.35 - 1.45',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'tomorrow',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 93 },
+      { name: 'Predictz.com', agree: true, confidence: 95 },
+      { name: 'GameGod Poisson', agree: true, confidence: 97 },
+      { name: 'BetBetter AI', agree: true, confidence: 92 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 95 }
+    ],
+    historicalNotes: [
+      'Winner SF 1 enters the final on a 12-match unbeaten streak in international play.',
+      'Winner SF 2 has conceded in 4 of their last 5 matches against European opposition.',
+      'Historically, the favorite in the World Cup Final has progress/won 80% of the time.'
+    ]
+  },
+  {
+    id: 't5',
+    league: 'Major League Soccer',
+    homeTeam: 'Inter Miami CF',
+    awayTeam: 'Chicago Fire FC',
+    timeStr: '19:00',
+    offsetDays: 1,
+    market: 'Over 2.5 Goals',
+    marketCode: 'O2.5',
+    confidence: 95,
+    suggestedOdds: '1.40 - 1.50',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'tomorrow',
@@ -173,45 +316,73 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 95 }
     ],
     historicalNotes: [
-      'Brazil won their group comfortably, averaging 2.4 expected goals per game.',
-      'Japan has conceded in all three of their group games against high-press opposition.',
-      'Brazil has never failed to progress from the first knockout round in the modern World Cup format.'
+      'Inter Miami matches have seen Over 2.5 goals in 85% of games since the return of their primary attacking lineup.',
+      'Chicago Fire FC has conceded in all of their away games this season.',
+      'Their last meeting ended in a 3-1 victory for Miami.'
     ]
   },
   {
-    id: 't4',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'Germany',
-    awayTeam: 'Paraguay',
-    timeStr: '20:30',
+    id: 'tom_pl1',
+    league: 'Club Friendlies • Premier League',
+    homeTeam: 'Walsall',
+    awayTeam: 'Aston Villa',
+    timeStr: '18:30',
     offsetDays: 1,
-    market: 'Germany to Win',
-    marketCode: 'GER Win',
-    confidence: 96,
-    suggestedOdds: '1.40 - 1.50',
+    market: 'Aston Villa to Win',
+    marketCode: 'AVL Win',
+    confidence: 95,
+    suggestedOdds: '1.35 - 1.45',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'tomorrow',
     riskLevel: 'Safe',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 94 },
-      { name: 'Predictz.com', agree: true, confidence: 96 },
+      { name: 'Forebet.com', agree: true, confidence: 93 },
+      { name: 'Predictz.com', agree: true, confidence: 95 },
       { name: 'GameGod Poisson', agree: true, confidence: 97 },
-      { name: 'BetBetter AI', agree: true, confidence: 94 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 96 }
+      { name: 'BetBetter AI', agree: true, confidence: 92 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 95 }
     ],
     historicalNotes: [
-      'Germany scored 8 goals in the group stage, exhibiting the highest shot conversion rate.',
-      'Paraguay kept only one clean sheet in a defensively fragile group stage run.',
-      'Germany has won 7 of their last 9 knockout matches against South American nations.'
+      'Aston Villa is field testing their primary squad depth in this local derby.',
+      'Walsall lost 4 of their last 6 home fixtures, showing defensive vulnerabilities.',
+      'Villa has won their last three pre-season meetings against Walsall by a combined score of 10-1.'
     ]
   },
   {
-    id: 'tom1',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'Netherlands',
-    awayTeam: 'Morocco',
-    timeStr: '23:00',
+    id: 'tom_bl1',
+    league: 'Club Friendlies • Bundesliga',
+    homeTeam: 'Bayern Munich',
+    awayTeam: 'Rottach-Egern',
+    timeStr: '15:00',
+    offsetDays: 1,
+    market: 'Over 3.5 Goals',
+    marketCode: 'O3.5',
+    confidence: 97,
+    suggestedOdds: '1.20 - 1.30',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'tomorrow',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 95 },
+      { name: 'Predictz.com', agree: true, confidence: 97 },
+      { name: 'GameGod Poisson', agree: true, confidence: 99 },
+      { name: 'BetBetter AI', agree: true, confidence: 94 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 97 }
+    ],
+    historicalNotes: [
+      'Bayern Munich historically scoring huge numbers in this traditional opening pre-season friendly.',
+      'Rottach-Egern is a local amateur side that conceded 27 goals to Bayern in a previous meeting.',
+      'This match serves strictly as target practice for Bayern\'s attackers.'
+    ]
+  },
+  {
+    id: 'tom_pl2',
+    league: 'Club Friendlies • Premier League',
+    homeTeam: 'Nottingham Forest',
+    awayTeam: 'Blackburn Rovers',
+    timeStr: '19:00',
     offsetDays: 1,
     market: 'Over 1.5 Goals',
     marketCode: 'O1.5',
@@ -229,83 +400,24 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 91 }
     ],
     historicalNotes: [
-      'Netherlands scored 2+ goals in each of their group stage matches.',
-      'Morocco scored in 8 of their last 9 international matches, showing consistent form.',
-      'Both sides average over 12 shots per game in this tournament.'
+      'Nottingham Forest conceded in each of their last 6 matches of the previous campaign.',
+      'Blackburn Rovers average 1.6 expected goals per match when playing away.',
+      'Their matches average 2.7 total goals when meeting in competitive fixtures.'
     ]
   },
 
-  // ==================== DAY AFTER TOMORROW'S LOCKS (Tuesday, June 30, 2026) ====================
+  // ==================== DAY AFTER TOMORROW'S LOCKS (Monday, July 20, 2026) ====================
   {
-    id: 'tom2',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'England',
-    awayTeam: 'DR Congo',
-    timeStr: '01:00',
+    id: 'tom1',
+    league: 'Major League Soccer',
+    homeTeam: 'Columbus Crew',
+    awayTeam: 'New York City FC',
+    timeStr: '18:30',
     offsetDays: 2,
-    market: 'England to Win',
-    marketCode: 'ENG Win',
-    confidence: 95,
-    suggestedOdds: '1.30 - 1.40',
-    consensusRatio: '5/5',
-    consensusCount: 5,
-    dateCategory: 'dayAfter',
-    riskLevel: 'Safe',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 93 },
-      { name: 'Predictz.com', agree: true, confidence: 95 },
-      { name: 'GameGod Poisson', agree: true, confidence: 96 },
-      { name: 'BetBetter AI', agree: true, confidence: 92 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 95 }
-    ],
-    historicalNotes: [
-      'England conceded zero goals in the group stage, showing defensive solidity.',
-      'DR Congo conceded 4 goals against Portugal in their final group match.',
-      'England\'s squad depth is fully fit with no suspension issues.'
-    ]
-  },
-  {
-    id: 'tom3',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'Ivory Coast',
-    awayTeam: 'Norway',
-    timeStr: '20:00',
-    offsetDays: 2,
-    market: 'Both Teams to Score',
-    marketCode: 'BTTS',
-    confidence: 88,
-    suggestedOdds: '1.75 - 1.90',
-    consensusRatio: '4/5',
-    consensusCount: 4,
-    dateCategory: 'dayAfter',
-    riskLevel: 'Value',
-    valueEdge: '+12.4% EV Edge',
-    riskMitigation: 'Both teams possess world-class individual attacking talent but struggle on defensive transitions.',
-    riskAnalysis: 'Value Play: Norway\'s Haaland is in prolific form while Ivory Coast scored in all group stage matches.',
-    sources: [
-      { name: 'Forebet.com', agree: true, confidence: 86 },
-      { name: 'Predictz.com', agree: true, confidence: 88 },
-      { name: 'GameGod Poisson', agree: true, confidence: 90 },
-      { name: 'BetBetter AI', agree: false, confidence: 74 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 88 }
-    ],
-    historicalNotes: [
-      'Erling Haaland has scored in all 3 of Norway\'s group stage fixtures.',
-      'Ivory Coast averaged 1.7 goals per match during their qualifying campaigns.',
-      'Norway conceded in all 3 of their group games against weaker opponents.'
-    ]
-  },
-  {
-    id: 'tom4',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'France',
-    awayTeam: 'Sweden',
-    timeStr: '23:00',
-    offsetDays: 2,
-    market: 'France Draw No Bet',
-    marketCode: 'FRA DNB',
+    market: 'Columbus Crew to Win',
+    marketCode: 'COL Win',
     confidence: 94,
-    suggestedOdds: '1.32 - 1.42',
+    suggestedOdds: '1.45 - 1.55',
     consensusRatio: '5/5',
     consensusCount: 5,
     dateCategory: 'dayAfter',
@@ -318,68 +430,183 @@ const basePredictions: BaseMatchPrediction[] = [
       { name: 'Our Ensemble Model', agree: true, confidence: 94 }
     ],
     historicalNotes: [
-      'France remains unbeaten against Sweden in their last 6 head-to-head fixtures.',
-      'Kylian Mbappé created 11 scoring chances in the group stage.',
-      'Sweden struggled in defensive transition against counter-attacks during groups.'
+      'Columbus Crew remains unbeaten at Lower.com Field in their last 14 fixtures.',
+      'New York City FC has struggled on defensive transitions away from home, conceding 1.7 goals per game.',
+      'Columbus has won their last three home fixtures against NYCFC by 2+ goals.'
     ]
   },
   {
-    id: 'dat1',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'Mexico',
-    awayTeam: 'Ecuador',
-    timeStr: '02:00',
+    id: 'tom3',
+    league: 'Major League Soccer',
+    homeTeam: 'FC Cincinnati',
+    awayTeam: 'Vancouver Whitecaps',
+    timeStr: '19:00',
     offsetDays: 2,
-    market: 'Over 2.5 Goals',
-    marketCode: 'O2.5',
-    confidence: 87,
-    suggestedOdds: '1.85 - 2.00',
+    market: 'FC Cincinnati Draw No Bet',
+    marketCode: 'CIN DNB',
+    confidence: 91,
+    suggestedOdds: '1.30 - 1.40',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 89 },
+      { name: 'Predictz.com', agree: true, confidence: 91 },
+      { name: 'GameGod Poisson', agree: true, confidence: 93 },
+      { name: 'BetBetter AI', agree: false, confidence: 76 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 91 }
+    ],
+    historicalNotes: [
+      'FC Cincinnati has one of the strongest defensive home records in MLS this season.',
+      'Vancouver Whitecaps averages only 0.9 goals when playing in eastern timezone venues.',
+      'Cincinnati has won 4 of their last 5 matchups against Western Conference opposition.'
+    ]
+  },
+  {
+    id: 'tom4',
+    league: 'Major League Soccer',
+    homeTeam: 'Philadelphia Union',
+    awayTeam: 'New York Red Bulls',
+    timeStr: '20:00',
+    offsetDays: 2,
+    market: 'Both Teams to Score',
+    marketCode: 'BTTS',
+    confidence: 88,
+    suggestedOdds: '1.70 - 1.85',
     consensusRatio: '4/5',
     consensusCount: 4,
     dateCategory: 'dayAfter',
     riskLevel: 'Value',
-    valueEdge: '+11.2% EV Edge',
-    riskMitigation: 'High-intensity continental rivalry with open offensive styles for both teams.',
-    riskAnalysis: 'Value Play: Implied probability is set at 47% by bookmakers, but our consensus model evaluates it at 58%.',
+    valueEdge: '+11.4% EV Edge',
+    riskMitigation: 'High-pressing styles of both teams often result in midfield turnovers and quick transition goals.',
+    riskAnalysis: 'Value Play: Implied probability is set at 52% by bookmakers, but our model rates the probability of both teams scoring at 61%.',
     sources: [
-      { name: 'Forebet.com', agree: true, confidence: 85 },
-      { name: 'Predictz.com', agree: true, confidence: 87 },
-      { name: 'GameGod Poisson', agree: true, confidence: 89 },
+      { name: 'Forebet.com', agree: true, confidence: 86 },
+      { name: 'Predictz.com', agree: true, confidence: 88 },
+      { name: 'GameGod Poisson', agree: true, confidence: 90 },
       { name: 'BetBetter AI', agree: false, confidence: 73 },
-      { name: 'Our Ensemble Model', agree: true, confidence: 87 }
+      { name: 'Our Ensemble Model', agree: true, confidence: 88 }
     ],
     historicalNotes: [
-      'Mexico\'s group games averaged 2.8 total goals per match.',
-      'Ecuador scored 5 goals in the group stage but conceded 4.',
-      'Their last 3 competitive meetings all finished with 3 or more goals scored.'
+      'Philadelphia Union has scored in 92% of their home games but kept only 2 clean sheets.',
+      'New York Red Bulls scored in all of their last 6 MLS away fixtures.',
+      'Historically, the Eastern Conference derby averages 2.9 goals per match.'
     ]
   },
   {
-    id: 'dat2',
-    league: 'World Cup • Round of 32',
-    homeTeam: 'Belgium',
-    awayTeam: 'Senegal',
-    timeStr: '04:00',
+    id: 'dat_pl1',
+    league: 'Club Friendlies • Premier League',
+    homeTeam: 'Porto',
+    awayTeam: 'Aston Villa',
+    timeStr: '19:00',
     offsetDays: 2,
-    market: 'Belgium Draw No Bet',
-    marketCode: 'BEL DNB',
-    confidence: 92,
-    suggestedOdds: '1.35 - 1.45',
+    market: 'Both Teams to Score',
+    marketCode: 'BTTS',
+    confidence: 88,
+    suggestedOdds: '1.70 - 1.85',
     consensusRatio: '4/5',
     consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Value',
+    valueEdge: '+10.5% EV Edge',
+    riskMitigation: 'Villa\'s high defensive line will be tested by Porto\'s quick transitions, while Porto is integrating new central defenders.',
+    riskAnalysis: 'Value Play: Bookmakers offer 1.70 on BTTS, but our model rates the probability of both teams scoring at 63%.',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 86 },
+      { name: 'Predictz.com', agree: true, confidence: 88 },
+      { name: 'GameGod Poisson', agree: true, confidence: 90 },
+      { name: 'BetBetter AI', agree: false, confidence: 74 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 88 }
+    ],
+    historicalNotes: [
+      'Porto scored in all of their home pre-season games in the last three seasons.',
+      'Aston Villa has managed only 1 clean sheet in their last 8 away friendly matches.',
+      'Both clubs average more than 1.8 goals per match under their current managers.'
+    ]
+  },
+  {
+    id: 'dat_lal1',
+    league: 'Club Friendlies • La Liga',
+    homeTeam: 'Birmingham City',
+    awayTeam: 'FC Barcelona',
+    timeStr: '18:00',
+    offsetDays: 2,
+    market: 'FC Barcelona to Win',
+    marketCode: 'BAR Win',
+    confidence: 94,
+    suggestedOdds: '1.30 - 1.40',
+    consensusRatio: '5/5',
+    consensusCount: 5,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 92 },
+      { name: 'Predictz.com', agree: true, confidence: 94 },
+      { name: 'GameGod Poisson', agree: true, confidence: 96 },
+      { name: 'BetBetter AI', agree: true, confidence: 91 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 94 }
+    ],
+    historicalNotes: [
+      'Barcelona is touring the UK and starts with a full-strength first-half squad.',
+      'Birmingham City is currently playing in League One and faces a significant gap in depth.',
+      'Barcelona has won all their previous friendly matches against English lower division sides.'
+    ]
+  },
+  {
+    id: 'dat_sa1',
+    league: 'Club Friendlies • Serie A',
+    homeTeam: 'Cannes',
+    awayTeam: 'AS Roma',
+    timeStr: '17:00',
+    offsetDays: 2,
+    market: 'AS Roma Draw No Bet',
+    marketCode: 'ROM DNB',
+    confidence: 92,
+    suggestedOdds: '1.25 - 1.35',
+    consensusRatio: '5/5',
+    consensusCount: 5,
     dateCategory: 'dayAfter',
     riskLevel: 'Safe',
     sources: [
       { name: 'Forebet.com', agree: true, confidence: 90 },
       { name: 'Predictz.com', agree: true, confidence: 92 },
       { name: 'GameGod Poisson', agree: true, confidence: 94 },
-      { name: 'BetBetter AI', agree: false, confidence: 77 },
+      { name: 'BetBetter AI', agree: true, confidence: 90 },
       { name: 'Our Ensemble Model', agree: true, confidence: 92 }
     ],
     historicalNotes: [
-      'Belgium remained unbeaten in their group stage campaign, conceding only 1 goal.',
-      'Senegal\'s squad is missing two key defensive starters due to card accumulation.',
-      'Belgium\'s xG of 2.1 per match is one of the highest in the tournament.'
+      'AS Roma is testing a defensive block under their new coaching staff.',
+      'Cannes plays in the lower tiers of French football and struggled to score in recent matches.',
+      'Roma\'s defensive organization is heavily favored to prevent Cannes from leading.'
+    ]
+  },
+  {
+    id: 'dat_l1',
+    league: 'Club Friendlies • Ligue 1',
+    homeTeam: 'Sturm Graz',
+    awayTeam: 'Paris Saint-Germain',
+    timeStr: '19:30',
+    offsetDays: 2,
+    market: 'Paris Saint-Germain to Win',
+    marketCode: 'PSG Win',
+    confidence: 93,
+    suggestedOdds: '1.35 - 1.45',
+    consensusRatio: '4/5',
+    consensusCount: 4,
+    dateCategory: 'dayAfter',
+    riskLevel: 'Safe',
+    sources: [
+      { name: 'Forebet.com', agree: true, confidence: 91 },
+      { name: 'Predictz.com', agree: true, confidence: 93 },
+      { name: 'GameGod Poisson', agree: true, confidence: 95 },
+      { name: 'BetBetter AI', agree: false, confidence: 77 },
+      { name: 'Our Ensemble Model', agree: true, confidence: 93 }
+    ],
+    historicalNotes: [
+      'PSG is integrating their star signings during this European tour.',
+      'Sturm Graz is in the middle of their local league preparations and may rotate heavily.',
+      'PSG\'s squad value is more than ten times that of Sturm Graz.'
     ]
   }
 ];
@@ -480,87 +707,67 @@ const staticLedger: LedgerEntry[] = [
   {
     id: 'l1',
     date: getOffsetDateString(1),
-    league: 'World Cup • Group D',
-    match: 'Paraguay vs Australia',
-    market: 'Both Teams to Score',
-    prediction: 'BTTS',
+    league: 'Major League Soccer',
+    match: 'Inter Miami CF vs Toronto FC',
+    market: 'Over 2.5 Goals',
+    prediction: 'O2.5',
     result: 'Won',
-    odds: 1.78
+    odds: 1.72
   },
   {
     id: 'l2',
     date: getOffsetDateString(1),
-    league: 'World Cup • Group D',
-    match: 'Türkiye vs USA',
-    market: 'Over 2.5 Goals',
-    prediction: 'O2.5',
+    league: 'World Cup • Semifinal',
+    match: 'France vs Spain',
+    market: 'France Draw No Bet',
+    prediction: 'FRA DNB',
     result: 'Won',
-    odds: 1.95
+    odds: 1.35
   },
   {
     id: 'l3',
     date: getOffsetDateString(1),
-    league: 'World Cup • Group F',
-    match: 'Netherlands vs Tunisia',
-    market: 'Netherlands Over 1.5 Goals',
-    prediction: 'NED O1.5',
+    league: 'Major League Soccer',
+    match: 'Los Angeles FC vs Real Salt Lake',
+    market: 'Los Angeles FC to Win',
+    prediction: 'LAF Win',
     result: 'Won',
-    odds: 1.32
+    odds: 1.55
   },
   {
     id: 'l4',
     date: getOffsetDateString(2),
-    league: 'World Cup • Group C',
-    match: 'Brazil vs Morocco',
-    market: 'Brazil Draw No Bet',
-    prediction: 'BRA DNB',
+    league: 'World Cup • Semifinal',
+    match: 'Brazil vs Germany',
+    market: 'Over 1.5 Goals',
+    prediction: 'O1.5',
     result: 'Won',
-    odds: 1.38
+    odds: 1.40
   },
   {
     id: 'l5',
     date: getOffsetDateString(2),
-    league: 'World Cup • Group B',
-    match: 'Bosnia and Herzegovina vs Qatar',
-    market: 'Over 1.5 Goals',
-    prediction: 'O1.5',
+    league: 'World Cup • Quarterfinal',
+    match: 'Uruguay vs Argentina',
+    market: 'Argentina to Win',
+    prediction: 'ARG Win',
     result: 'Lost',
-    odds: 1.28,
+    odds: 1.85,
     lossReason: {
-      whatHappened: 'Qatar set up a disciplined 5-4-1 low block that frustrated Bosnia\'s attack for 90 minutes. The match ended 0-0 in a slow-paced affair where Bosnia created only 2 shots on target despite heavy possession.',
-      modelReflection: 'The model underweighted Qatar\'s defensive organisation, which was significantly reinforced after their heavy defeat in the opening group game. Tactical regression to extreme conservatism was not anticipated.',
-      whatLearned: 'Teams that have conceded 4+ goals in their previous match often set up ultra-defensively in the next fixture. Apply a "defensive shame" factor to goal-line markets after heavy losses.'
+      whatHappened: 'Argentina conceded a late penalty in the 94th minute of regular time, resulting in a 1-1 draw. Argentina dominated possession with 64% and had 7 shots on target but failed to secure the win in 90 minutes.',
+      modelReflection: 'The model underestimated Uruguay\'s low-block counter-attacking resilience in the final 10 minutes and the late-game variance of penalty calls in high-stakes knockout matches.',
+      whatLearned: 'For knockout fixtures between highly balanced defensive sides, apply a discount factor to straight win markets and favor Draw No Bet or Double Chance predictions.'
     }
   },
   {
     id: 'l6',
     date: getOffsetDateString(2),
-    league: 'World Cup • Group E',
-    match: 'Germany vs Curaçao',
-    market: 'Germany Over 1.5 Goals',
-    prediction: 'GER O1.5',
-    result: 'Won',
-    odds: 1.20
-  },
-  {
-    id: 'l7',
-    date: getOffsetDateString(3),
-    league: 'World Cup • Group I',
-    match: 'France vs Senegal',
-    market: 'France Draw No Bet',
-    prediction: 'FRA DNB',
-    result: 'Won',
-    odds: 1.42
-  },
-  {
-    id: 'l8',
-    date: getOffsetDateString(3),
-    league: 'World Cup • Group G',
-    match: 'Belgium vs Egypt',
+    league: 'Major League Soccer',
+    match: 'Seattle Sounders vs Portland Timbers',
     market: 'Over 2.5 Goals',
     prediction: 'O2.5',
     result: 'Won',
-    odds: 1.88
+    odds: 1.60
   }
 ];
 

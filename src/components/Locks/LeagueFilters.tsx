@@ -10,7 +10,7 @@ const leagues = [
   'World Cup',
   'Premier League',
   'La Liga',
-  'Serie A',
+  'MLS',
   'Bundesliga',
   'Ligue 1',
   'Champions League'
