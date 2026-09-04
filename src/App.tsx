@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { StateProvider, useAppState } from './services/stateStore';
 import { Header } from './components/Navigation/Header';
 import { NavigationBar } from './components/Navigation/NavigationBar';
@@ -10,7 +10,15 @@ import { LedgerTable } from './components/Ledger/LedgerTable';
 import { LossExplainerDialog } from './components/Ledger/LossExplainerDialog';
 import { SourcesView } from './components/Sources/SourcesView';
 import { MeView } from './components/Me/MeView';
-import { mockPredictions } from './services/mockData';
+import {
+  isDemoMode,
+  loadMonitoredFixtures,
+  loadShadowPredictions,
+  loadVerifiedPredictions,
+  predictions,
+  type MonitoredFixture,
+  type ShadowPrediction,
+} from './services/predictionData';
 import { getCalendarLabels } from './services/utils';
 
 const AppContent: React.FC = () => {
@@ -20,11 +28,20 @@ const AppContent: React.FC = () => {
   const [locksSubTab, setLocksSubTab] = useState<'today' | 'tomorrow' | 'dayAfter'>('today');
   const [selectedLeague, setSelectedLeague] = useState('All Leagues');
   const [selectedRiskProfile, setSelectedRiskProfile] = useState<'all' | 'safe' | 'value'>('all');
+  const [availablePredictions, setAvailablePredictions] = useState(predictions);
+  const [monitoredFixtures, setMonitoredFixtures] = useState<MonitoredFixture[]>([]);
+  const [shadowPredictions, setShadowPredictions] = useState<ShadowPrediction[]>([]);
+
+  useEffect(() => {
+    loadVerifiedPredictions().then(setAvailablePredictions).catch(() => setAvailablePredictions([]));
+    loadMonitoredFixtures().then(setMonitoredFixtures).catch(() => setMonitoredFixtures([]));
+    loadShadowPredictions().then(setShadowPredictions).catch(() => setShadowPredictions([]));
+  }, []);
 
   const calendarLabels = getCalendarLabels();
 
   // Filter predictions based on subtab (Today/Tomorrow/Day After), selected League, and selected Risk Profile
-  const filteredPredictions = mockPredictions.filter((match) => {
+  const filteredPredictions = availablePredictions.filter((match) => {
     const matchesTab = match.dateCategory === locksSubTab;
     const matchesLeague = 
       selectedLeague === 'All Leagues' || 
@@ -48,6 +65,15 @@ const AppContent: React.FC = () => {
         {/* TAB 1: LOCKS (DASHBOARD) */}
         {activeTab === 'locks' && (
           <div className="locks-tab-view fade-in">
+            {!isDemoMode && availablePredictions.length === 0 && (
+              <div className="why-card" role="status" style={{ marginBottom: '16px' }}>
+                <strong>Verified predictions are temporarily unavailable.</strong>
+                <p style={{ marginTop: '6px' }}>
+                  {monitoredFixtures.length} real upcoming fixtures are being monitored, but none
+                  has passed the source-consensus and internal-model checks.
+                </p>
+              </div>
+            )}
             {/* Custom M3 Segmented Control for Today vs Tomorrow vs Day After */}
             <div style={{
               display: 'flex',
@@ -155,13 +181,64 @@ const AppContent: React.FC = () => {
                     <line x1="12" y1="8" x2="12" y2="12"></line>
                     <line x1="12" y1="16" x2="12.01" y2="16"></line>
                   </svg>
-                  <h3>No 95%+ Locks Found</h3>
+                  <h3>{isDemoMode ? 'No demo picks found' : 'No verified predictions available'}</h3>
                   <p style={{ marginTop: '8px', fontSize: '0.875rem' }}>
-                    There are no high-probability matches matching the "{selectedLeague}" filter in this section right now.
+                    {isDemoMode
+                      ? `There are no demo matches matching the "${selectedLeague}" filter in this section.`
+                      : 'No prediction has passed a real, auditable verification pipeline. Please check back later.'}
                   </p>
                 </div>
               )}
             </div>
+            {!isDemoMode && filteredPredictions.length === 0 && monitoredFixtures.length > 0 && (
+              <section style={{ marginTop: '20px' }}>
+                <h3 className="section-title">Internal model — shadow evaluation only</h3>
+                <p style={{ marginBottom: '12px', color: 'var(--md-sys-color-on-surface-variant)' }}>
+                  These probabilities are unpublished model observations, not verified betting picks.
+                </p>
+                <div className="locks-list">
+                  {shadowPredictions.slice(0, 8).map((prediction) => (
+                    <div className="lock-card" key={`${prediction.home_team}-${prediction.away_team}-${prediction.market}`}>
+                      <div className="lock-card-header">
+                        <span className="kickoff-time">{new Date(prediction.kickoff_utc).toLocaleString()}</span>
+                        <span className="tagline-badge">Shadow</span>
+                      </div>
+                      <div className="lock-card-body">
+                        <div className="match-details">
+                          <div className="teams-name">{prediction.home_team} vs {prediction.away_team}</div>
+                          <span className="market-badge">{prediction.market}</span>
+                        </div>
+                        <div className="confidence-wing">
+                          <span className="confidence-pct mid">{Math.round(prediction.probability * 100)}%</span>
+                          <span className="confidence-label">Model only</span>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+            {!isDemoMode && filteredPredictions.length === 0 && monitoredFixtures.length > 0 && (
+              <section style={{ marginTop: '20px' }}>
+                <h3 className="section-title">Monitored fixtures — not betting picks</h3>
+                <div className="locks-list">
+                  {monitoredFixtures.slice(0, 12).map((fixture) => (
+                    <div className="lock-card" key={fixture.fixture_id}>
+                      <div className="lock-card-header">
+                        <span className="kickoff-time">{new Date(fixture.kickoff_utc).toLocaleString()}</span>
+                      </div>
+                      <div className="lock-card-body">
+                        <div className="match-details">
+                          <div className="teams-name">{fixture.home_team} vs {fixture.away_team}</div>
+                          <div className="league-name">{fixture.competition}</div>
+                        </div>
+                        <span className="tagline-badge">Awaiting analysis</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
           </div>
         )}
 

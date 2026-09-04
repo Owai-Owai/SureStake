@@ -665,7 +665,7 @@ basePredictions.forEach((p) => {
     
     // Only display in the upcoming locks if it falls in Today, Tomorrow, or Day After
     if (category === 'today' || category === 'tomorrow' || category === 'dayAfter') {
-      let kickoffTimeStr = '';
+      let kickoffTimeStr: string;
       const hourStr = String(kickoffDate.getHours()).padStart(2, '0');
       const minStr = String(kickoffDate.getMinutes()).padStart(2, '0');
       

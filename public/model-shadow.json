@@ -1,0 +1,2046 @@
+{
+  "generated_at": "2026-09-04T09:24:03.122664Z",
+  "model": "poisson-baseline-v1",
+  "predictions": [
+    {
+      "source": "internal-model",
+      "home_team": "Olympique Lyonnais",
+      "away_team": "AJ Auxerre",
+      "kickoff_utc": "2026-09-04T17:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7372650707903793,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique Lyonnais",
+      "away_team": "AJ Auxerre",
+      "kickoff_utc": "2026-09-04T17:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.48661889469296654,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique Lyonnais",
+      "away_team": "AJ Auxerre",
+      "kickoff_utc": "2026-09-04T17:00:00Z",
+      "market": "1X",
+      "probability": 0.8069631613027418,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique Lyonnais",
+      "away_team": "AJ Auxerre",
+      "kickoff_utc": "2026-09-04T17:00:00Z",
+      "market": "X2",
+      "probability": 0.42944875263777016,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sparta Rotterdam",
+      "away_team": "PEC Zwolle",
+      "kickoff_utc": "2026-09-04T18:00:00Z",
+      "market": "O1.5",
+      "probability": 0.8694506164446548,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sparta Rotterdam",
+      "away_team": "PEC Zwolle",
+      "kickoff_utc": "2026-09-04T18:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.6788409721240313,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sparta Rotterdam",
+      "away_team": "PEC Zwolle",
+      "kickoff_utc": "2026-09-04T18:00:00Z",
+      "market": "1X",
+      "probability": 0.7102914679139783,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sparta Rotterdam",
+      "away_team": "PEC Zwolle",
+      "kickoff_utc": "2026-09-04T18:00:00Z",
+      "market": "X2",
+      "probability": 0.5039218944106566,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "VfB Stuttgart",
+      "away_team": "1. FC K\u00f6ln",
+      "kickoff_utc": "2026-09-04T18:30:00Z",
+      "market": "O1.5",
+      "probability": 0.762200229443592,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "VfB Stuttgart",
+      "away_team": "1. FC K\u00f6ln",
+      "kickoff_utc": "2026-09-04T18:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.49276458848282834,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "VfB Stuttgart",
+      "away_team": "1. FC K\u00f6ln",
+      "kickoff_utc": "2026-09-04T18:30:00Z",
+      "market": "1X",
+      "probability": 0.8333637200066836,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "VfB Stuttgart",
+      "away_team": "1. FC K\u00f6ln",
+      "kickoff_utc": "2026-09-04T18:30:00Z",
+      "market": "X2",
+      "probability": 0.38504629874090424,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Genoa CFC",
+      "away_team": "Como 1907",
+      "kickoff_utc": "2026-09-04T18:45:00Z",
+      "market": "O1.5",
+      "probability": 0.7127874123215108,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Genoa CFC",
+      "away_team": "Como 1907",
+      "kickoff_utc": "2026-09-04T18:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4465529075931046,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Genoa CFC",
+      "away_team": "Como 1907",
+      "kickoff_utc": "2026-09-04T18:45:00Z",
+      "market": "1X",
+      "probability": 0.40526079977160484,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Genoa CFC",
+      "away_team": "Como 1907",
+      "kickoff_utc": "2026-09-04T18:45:00Z",
+      "market": "X2",
+      "probability": 0.8307948838600598,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Real Betis Balompi\u00e9",
+      "away_team": "Real Madrid CF",
+      "kickoff_utc": "2026-09-04T19:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7465809443564744,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Real Betis Balompi\u00e9",
+      "away_team": "Real Madrid CF",
+      "kickoff_utc": "2026-09-04T19:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5412892439779053,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Real Betis Balompi\u00e9",
+      "away_team": "Real Madrid CF",
+      "kickoff_utc": "2026-09-04T19:00:00Z",
+      "market": "1X",
+      "probability": 0.5847796600552816,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Real Betis Balompi\u00e9",
+      "away_team": "Real Madrid CF",
+      "kickoff_utc": "2026-09-04T19:00:00Z",
+      "market": "X2",
+      "probability": 0.6734587945505781,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "AS Monaco FC",
+      "kickoff_utc": "2026-09-04T19:05:00Z",
+      "market": "O1.5",
+      "probability": 0.8633820071367457,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "AS Monaco FC",
+      "kickoff_utc": "2026-09-04T19:05:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5819587749531765,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "AS Monaco FC",
+      "kickoff_utc": "2026-09-04T19:05:00Z",
+      "market": "1X",
+      "probability": 0.8661430657797622,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "AS Monaco FC",
+      "kickoff_utc": "2026-09-04T19:05:00Z",
+      "market": "X2",
+      "probability": 0.3035647849238914,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Porto",
+      "away_team": "Moreirense FC",
+      "kickoff_utc": "2026-09-04T19:15:00Z",
+      "market": "O1.5",
+      "probability": 0.7042924069926637,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Porto",
+      "away_team": "Moreirense FC",
+      "kickoff_utc": "2026-09-04T19:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.32688401847678505,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Porto",
+      "away_team": "Moreirense FC",
+      "kickoff_utc": "2026-09-04T19:15:00Z",
+      "market": "1X",
+      "probability": 0.9214018608568998,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Porto",
+      "away_team": "Moreirense FC",
+      "kickoff_utc": "2026-09-04T19:15:00Z",
+      "market": "X2",
+      "probability": 0.2660458121044771,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Newcastle United FC",
+      "away_team": "AFC Bournemouth",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "market": "O1.5",
+      "probability": 0.8980728668023525,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Newcastle United FC",
+      "away_team": "AFC Bournemouth",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.7289047338865718,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Newcastle United FC",
+      "away_team": "AFC Bournemouth",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "market": "1X",
+      "probability": 0.6567196089300533,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Newcastle United FC",
+      "away_team": "AFC Bournemouth",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "market": "X2",
+      "probability": 0.5525136604449989,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "ACF Fiorentina",
+      "away_team": "Torino FC",
+      "kickoff_utc": "2026-09-05T13:00:00Z",
+      "market": "O1.5",
+      "probability": 0.6964836006540089,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "ACF Fiorentina",
+      "away_team": "Torino FC",
+      "kickoff_utc": "2026-09-05T13:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.46741845835463597,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "ACF Fiorentina",
+      "away_team": "Torino FC",
+      "kickoff_utc": "2026-09-05T13:00:00Z",
+      "market": "1X",
+      "probability": 0.7695821520102848,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "ACF Fiorentina",
+      "away_team": "Torino FC",
+      "kickoff_utc": "2026-09-05T13:00:00Z",
+      "market": "X2",
+      "probability": 0.49104649336535955,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "1. FC Union Berlin",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "O1.5",
+      "probability": 0.8249132366532833,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "1. FC Union Berlin",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5445369373468942,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "1. FC Union Berlin",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "1X",
+      "probability": 0.8537347696449196,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "1. FC Union Berlin",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "X2",
+      "probability": 0.3349821665881669,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "Borussia Dortmund",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "O1.5",
+      "probability": 0.7800432095472208,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "Borussia Dortmund",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5789630927750808,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "Borussia Dortmund",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "1X",
+      "probability": 0.59669627515225,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "Borussia Dortmund",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "X2",
+      "probability": 0.652172762047406,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SV Werder Bremen",
+      "away_team": "RB Leipzig",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "O1.5",
+      "probability": 0.796313381065241,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SV Werder Bremen",
+      "away_team": "RB Leipzig",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5746363290281785,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SV Werder Bremen",
+      "away_team": "RB Leipzig",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "1X",
+      "probability": 0.47559793310773957,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SV Werder Bremen",
+      "away_team": "RB Leipzig",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "market": "X2",
+      "probability": 0.7553084134977277,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Tottenham Hotspur FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "O1.5",
+      "probability": 0.6880376760676851,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Tottenham Hotspur FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4793978296597105,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Tottenham Hotspur FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "1X",
+      "probability": 0.5718462074112185,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Tottenham Hotspur FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "X2",
+      "probability": 0.7027025134191298,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Fulham FC",
+      "away_team": "Crystal Palace FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "O1.5",
+      "probability": 0.726202350373307,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Fulham FC",
+      "away_team": "Crystal Palace FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5064067022005219,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Fulham FC",
+      "away_team": "Crystal Palace FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "1X",
+      "probability": 0.7410374859127374,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Fulham FC",
+      "away_team": "Crystal Palace FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "X2",
+      "probability": 0.5156178686011321,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Leeds United FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7676662485112098,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Leeds United FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5201062449414905,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Leeds United FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "1X",
+      "probability": 0.8026981849394579,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Leeds United FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "X2",
+      "probability": 0.4250025967547768,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brentford FC",
+      "away_team": "Sunderland AFC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7200578364768871,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brentford FC",
+      "away_team": "Sunderland AFC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.47561795757699193,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brentford FC",
+      "away_team": "Sunderland AFC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "1X",
+      "probability": 0.7975587791864177,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Brentford FC",
+      "away_team": "Sunderland AFC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "market": "X2",
+      "probability": 0.4476018982298677,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Athletic Club",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "kickoff_utc": "2026-09-05T14:15:00Z",
+      "market": "O1.5",
+      "probability": 0.675450498198706,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Athletic Club",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "kickoff_utc": "2026-09-05T14:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.47285690604457675,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Athletic Club",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "kickoff_utc": "2026-09-05T14:15:00Z",
+      "market": "1X",
+      "probability": 0.633542902463746,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Athletic Club",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "kickoff_utc": "2026-09-05T14:15:00Z",
+      "market": "X2",
+      "probability": 0.6481094655868875,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "FC Famalic\u00e3o",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "O1.5",
+      "probability": 0.6083749367251687,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "FC Famalic\u00e3o",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4105499161224594,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "FC Famalic\u00e3o",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "1X",
+      "probability": 0.6181116405056711,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "FC Famalic\u00e3o",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "X2",
+      "probability": 0.6846258682021023,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "Feyenoord Rotterdam",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "O1.5",
+      "probability": 0.8677507967175622,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "Feyenoord Rotterdam",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.6872591842949122,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "Feyenoord Rotterdam",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "1X",
+      "probability": 0.5919000122364115,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "Feyenoord Rotterdam",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "market": "X2",
+      "probability": 0.6294497688128297,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Racing Club de Lens",
+      "away_team": "FC Lorient",
+      "kickoff_utc": "2026-09-05T15:15:00Z",
+      "market": "O1.5",
+      "probability": 0.7408321016389491,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Racing Club de Lens",
+      "away_team": "FC Lorient",
+      "kickoff_utc": "2026-09-05T15:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.44575844811169485,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Racing Club de Lens",
+      "away_team": "FC Lorient",
+      "kickoff_utc": "2026-09-05T15:15:00Z",
+      "market": "1X",
+      "probability": 0.8611835559250929,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Racing Club de Lens",
+      "away_team": "FC Lorient",
+      "kickoff_utc": "2026-09-05T15:15:00Z",
+      "market": "X2",
+      "probability": 0.35184180957136846,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "SSC Napoli",
+      "kickoff_utc": "2026-09-05T16:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7821293621350224,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "SSC Napoli",
+      "kickoff_utc": "2026-09-05T16:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.537683961652359,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "SSC Napoli",
+      "kickoff_utc": "2026-09-05T16:00:00Z",
+      "market": "1X",
+      "probability": 0.7990977616322785,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "SSC Napoli",
+      "kickoff_utc": "2026-09-05T16:00:00Z",
+      "market": "X2",
+      "probability": 0.424963581997562,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Utrecht",
+      "away_team": "Go Ahead Eagles",
+      "kickoff_utc": "2026-09-05T16:45:00Z",
+      "market": "O1.5",
+      "probability": 0.72217328594509,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Utrecht",
+      "away_team": "Go Ahead Eagles",
+      "kickoff_utc": "2026-09-05T16:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4553377531770872,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Utrecht",
+      "away_team": "Go Ahead Eagles",
+      "kickoff_utc": "2026-09-05T16:45:00Z",
+      "market": "1X",
+      "probability": 0.8308023083179881,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Utrecht",
+      "away_team": "Go Ahead Eagles",
+      "kickoff_utc": "2026-09-05T16:45:00Z",
+      "market": "X2",
+      "probability": 0.4020578483083616,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Alverca",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-05T17:00:00Z",
+      "market": "O1.5",
+      "probability": 0.75261134713673,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Alverca",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-05T17:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4951634523616664,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Alverca",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-05T17:00:00Z",
+      "market": "1X",
+      "probability": 0.4106368074799577,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Alverca",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-05T17:00:00Z",
+      "market": "X2",
+      "probability": 0.8171513636150454,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AFC Ajax",
+      "away_team": "PSV",
+      "kickoff_utc": "2026-09-05T18:00:00Z",
+      "market": "O1.5",
+      "probability": 0.816158507411757,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AFC Ajax",
+      "away_team": "PSV",
+      "kickoff_utc": "2026-09-05T18:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.609786403199506,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AFC Ajax",
+      "away_team": "PSV",
+      "kickoff_utc": "2026-09-05T18:00:00Z",
+      "market": "1X",
+      "probability": 0.5145242258906403,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AFC Ajax",
+      "away_team": "PSV",
+      "kickoff_utc": "2026-09-05T18:00:00Z",
+      "market": "X2",
+      "probability": 0.7168279500058383,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AS Roma",
+      "away_team": "Atalanta BC",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "O1.5",
+      "probability": 0.6506945263025394,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AS Roma",
+      "away_team": "Atalanta BC",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.40771376123404185,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AS Roma",
+      "away_team": "Atalanta BC",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "1X",
+      "probability": 0.8073457364072412,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "AS Roma",
+      "away_team": "Atalanta BC",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "X2",
+      "probability": 0.4587548595892066,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Le Havre AC",
+      "away_team": "Stade Brestois 29",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "O1.5",
+      "probability": 0.6714875882315823,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Le Havre AC",
+      "away_team": "Stade Brestois 29",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4406574626269955,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Le Havre AC",
+      "away_team": "Stade Brestois 29",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "1X",
+      "probability": 0.7788845989743372,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Le Havre AC",
+      "away_team": "Stade Brestois 29",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "market": "X2",
+      "probability": 0.4880147872421803,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sporting Clube de Portugal",
+      "away_team": "CD Nacional",
+      "kickoff_utc": "2026-09-05T19:30:00Z",
+      "market": "O1.5",
+      "probability": 0.7960254953587182,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sporting Clube de Portugal",
+      "away_team": "CD Nacional",
+      "kickoff_utc": "2026-09-05T19:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.40330775576021977,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sporting Clube de Portugal",
+      "away_team": "CD Nacional",
+      "kickoff_utc": "2026-09-05T19:30:00Z",
+      "market": "1X",
+      "probability": 0.9264339063359982,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Sporting Clube de Portugal",
+      "away_team": "CD Nacional",
+      "kickoff_utc": "2026-09-05T19:30:00Z",
+      "market": "X2",
+      "probability": 0.22627155698098084,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Groningen",
+      "away_team": "FC Twente '65",
+      "kickoff_utc": "2026-09-06T10:15:00Z",
+      "market": "O1.5",
+      "probability": 0.7587316773995869,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Groningen",
+      "away_team": "FC Twente '65",
+      "kickoff_utc": "2026-09-06T10:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5565839806355091,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Groningen",
+      "away_team": "FC Twente '65",
+      "kickoff_utc": "2026-09-06T10:15:00Z",
+      "market": "1X",
+      "probability": 0.6246437893825982,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Groningen",
+      "away_team": "FC Twente '65",
+      "kickoff_utc": "2026-09-06T10:15:00Z",
+      "market": "X2",
+      "probability": 0.6312685446527033,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SC Heerenveen",
+      "away_team": "AZ",
+      "kickoff_utc": "2026-09-06T12:30:00Z",
+      "market": "O1.5",
+      "probability": 0.7754596185363882,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SC Heerenveen",
+      "away_team": "AZ",
+      "kickoff_utc": "2026-09-06T12:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5631072781481277,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SC Heerenveen",
+      "away_team": "AZ",
+      "kickoff_utc": "2026-09-06T12:30:00Z",
+      "market": "1X",
+      "probability": 0.7201654499515062,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "SC Heerenveen",
+      "away_team": "AZ",
+      "kickoff_utc": "2026-09-06T12:30:00Z",
+      "market": "X2",
+      "probability": 0.5239217690439915,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Everton FC",
+      "away_team": "Manchester United FC",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7983962298272449,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Everton FC",
+      "away_team": "Manchester United FC",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5911717773342782,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Everton FC",
+      "away_team": "Manchester United FC",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "market": "1X",
+      "probability": 0.5292063502166808,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Everton FC",
+      "away_team": "Manchester United FC",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "market": "X2",
+      "probability": 0.709026644587412,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Hamburger SV",
+      "away_team": "1. FSV Mainz 05",
+      "kickoff_utc": "2026-09-06T13:30:00Z",
+      "market": "O1.5",
+      "probability": 0.7532074054997037,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Hamburger SV",
+      "away_team": "1. FSV Mainz 05",
+      "kickoff_utc": "2026-09-06T13:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5482401819764068,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Hamburger SV",
+      "away_team": "1. FSV Mainz 05",
+      "kickoff_utc": "2026-09-06T13:30:00Z",
+      "market": "1X",
+      "probability": 0.6729812509134969,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Hamburger SV",
+      "away_team": "1. FSV Mainz 05",
+      "kickoff_utc": "2026-09-06T13:30:00Z",
+      "market": "X2",
+      "probability": 0.5832031772374355,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Valencia CF",
+      "away_team": "FC Barcelona",
+      "kickoff_utc": "2026-09-06T14:15:00Z",
+      "market": "O1.5",
+      "probability": 0.8332475787493712,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Valencia CF",
+      "away_team": "FC Barcelona",
+      "kickoff_utc": "2026-09-06T14:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.6227134713495578,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Valencia CF",
+      "away_team": "FC Barcelona",
+      "kickoff_utc": "2026-09-06T14:15:00Z",
+      "market": "1X",
+      "probability": 0.47890925603469026,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Valencia CF",
+      "away_team": "FC Barcelona",
+      "kickoff_utc": "2026-09-06T14:15:00Z",
+      "market": "X2",
+      "probability": 0.7423953738738333,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CD Santa Clara",
+      "away_team": "Rio Ave FC",
+      "kickoff_utc": "2026-09-06T14:30:00Z",
+      "market": "O1.5",
+      "probability": 0.6343418323127391,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CD Santa Clara",
+      "away_team": "Rio Ave FC",
+      "kickoff_utc": "2026-09-06T14:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.42997570291100023,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CD Santa Clara",
+      "away_team": "Rio Ave FC",
+      "kickoff_utc": "2026-09-06T14:30:00Z",
+      "market": "1X",
+      "probability": 0.7076532952623731,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CD Santa Clara",
+      "away_team": "Rio Ave FC",
+      "kickoff_utc": "2026-09-06T14:30:00Z",
+      "market": "X2",
+      "probability": 0.5843698468068921,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Angers SCO",
+      "away_team": "Stade Rennais FC 1901",
+      "kickoff_utc": "2026-09-06T15:15:00Z",
+      "market": "O1.5",
+      "probability": 0.7889236149845139,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Angers SCO",
+      "away_team": "Stade Rennais FC 1901",
+      "kickoff_utc": "2026-09-06T15:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5884880736732014,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Angers SCO",
+      "away_team": "Stade Rennais FC 1901",
+      "kickoff_utc": "2026-09-06T15:15:00Z",
+      "market": "1X",
+      "probability": 0.58887753713876,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Angers SCO",
+      "away_team": "Stade Rennais FC 1901",
+      "kickoff_utc": "2026-09-06T15:15:00Z",
+      "market": "X2",
+      "probability": 0.6570020060725282,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "FC Augsburg",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "O1.5",
+      "probability": 0.8249572424722277,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "FC Augsburg",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.6184134761954526,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "FC Augsburg",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "1X",
+      "probability": 0.7237401901619998,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "FC Augsburg",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "X2",
+      "probability": 0.5036429694733511,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Arsenal FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "O1.5",
+      "probability": 0.7758878191833944,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Arsenal FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5148760883487539,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Arsenal FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "1X",
+      "probability": 0.8233272418965463,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Arsenal FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "market": "X2",
+      "probability": 0.39446483224435414,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bologna FC 1909",
+      "away_team": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-09-06T16:00:00Z",
+      "market": "O1.5",
+      "probability": 0.6478509197776529,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bologna FC 1909",
+      "away_team": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-09-06T16:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.44622911035406215,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bologna FC 1909",
+      "away_team": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-09-06T16:00:00Z",
+      "market": "1X",
+      "probability": 0.6168215252981785,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Bologna FC 1909",
+      "away_team": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-09-06T16:00:00Z",
+      "market": "X2",
+      "probability": 0.6731077856929755,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Deportivo Alav\u00e9s",
+      "away_team": "CA Osasuna",
+      "kickoff_utc": "2026-09-06T16:30:00Z",
+      "market": "O1.5",
+      "probability": 0.6229312722228347,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Deportivo Alav\u00e9s",
+      "away_team": "CA Osasuna",
+      "kickoff_utc": "2026-09-06T16:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.41437258967455326,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Deportivo Alav\u00e9s",
+      "away_team": "CA Osasuna",
+      "kickoff_utc": "2026-09-06T16:30:00Z",
+      "market": "1X",
+      "probability": 0.7345341090506929,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Deportivo Alav\u00e9s",
+      "away_team": "CA Osasuna",
+      "kickoff_utc": "2026-09-06T16:30:00Z",
+      "market": "X2",
+      "probability": 0.5581501716023566,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Vit\u00f3ria SC",
+      "away_team": "Casa Pia AC",
+      "kickoff_utc": "2026-09-06T17:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7327733139596351,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Vit\u00f3ria SC",
+      "away_team": "Casa Pia AC",
+      "kickoff_utc": "2026-09-06T17:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.46583698988138095,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Vit\u00f3ria SC",
+      "away_team": "Casa Pia AC",
+      "kickoff_utc": "2026-09-06T17:00:00Z",
+      "market": "1X",
+      "probability": 0.8303291684420072,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Vit\u00f3ria SC",
+      "away_team": "Casa Pia AC",
+      "kickoff_utc": "2026-09-06T17:00:00Z",
+      "market": "X2",
+      "probability": 0.3991365801064488,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique de Marseille",
+      "away_team": "Paris FC",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "O1.5",
+      "probability": 0.8118383352028121,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique de Marseille",
+      "away_team": "Paris FC",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5747459074893022,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique de Marseille",
+      "away_team": "Paris FC",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "1X",
+      "probability": 0.7926791238875149,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Olympique de Marseille",
+      "away_team": "Paris FC",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "X2",
+      "probability": 0.42350058468997354,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Juventus FC",
+      "away_team": "AC Milan",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "O1.5",
+      "probability": 0.6587436124558443,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Juventus FC",
+      "away_team": "AC Milan",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.45716529659948457,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Juventus FC",
+      "away_team": "AC Milan",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "1X",
+      "probability": 0.6532058185070246,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Juventus FC",
+      "away_team": "AC Milan",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "market": "X2",
+      "probability": 0.6337398836934456,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Sevilla FC",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "market": "O1.5",
+      "probability": 0.7385299520333508,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Sevilla FC",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.534644852144204,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Sevilla FC",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "market": "1X",
+      "probability": 0.6540690430460239,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Sevilla FC",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "market": "X2",
+      "probability": 0.607646216293811,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Cagliari Calcio",
+      "away_team": "US Lecce",
+      "kickoff_utc": "2026-09-07T16:30:00Z",
+      "market": "O1.5",
+      "probability": 0.6332587163045168,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Cagliari Calcio",
+      "away_team": "US Lecce",
+      "kickoff_utc": "2026-09-07T16:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4236074239189746,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Cagliari Calcio",
+      "away_team": "US Lecce",
+      "kickoff_utc": "2026-09-07T16:30:00Z",
+      "market": "1X",
+      "probability": 0.7329491274744586,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Cagliari Calcio",
+      "away_team": "US Lecce",
+      "kickoff_utc": "2026-09-07T16:30:00Z",
+      "market": "X2",
+      "probability": 0.5563402949222191,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Getafe CF",
+      "away_team": "RC Celta de Vigo",
+      "kickoff_utc": "2026-09-07T17:00:00Z",
+      "market": "O1.5",
+      "probability": 0.5329483428219312,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Getafe CF",
+      "away_team": "RC Celta de Vigo",
+      "kickoff_utc": "2026-09-07T17:00:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.34484384197669177,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Getafe CF",
+      "away_team": "RC Celta de Vigo",
+      "kickoff_utc": "2026-09-07T17:00:00Z",
+      "market": "1X",
+      "probability": 0.610645596676167,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Getafe CF",
+      "away_team": "RC Celta de Vigo",
+      "kickoff_utc": "2026-09-07T17:00:00Z",
+      "market": "X2",
+      "probability": 0.7174859205663217,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Udinese Calcio",
+      "away_team": "SS Lazio",
+      "kickoff_utc": "2026-09-07T18:45:00Z",
+      "market": "O1.5",
+      "probability": 0.44441295976877504,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Udinese Calcio",
+      "away_team": "SS Lazio",
+      "kickoff_utc": "2026-09-07T18:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.2791444895290139,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Udinese Calcio",
+      "away_team": "SS Lazio",
+      "kickoff_utc": "2026-09-07T18:45:00Z",
+      "market": "1X",
+      "probability": 0.6570547883329214,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Udinese Calcio",
+      "away_team": "SS Lazio",
+      "kickoff_utc": "2026-09-07T18:45:00Z",
+      "market": "X2",
+      "probability": 0.7088201815502053,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "GD Estoril Praia",
+      "away_team": "FC Arouca",
+      "kickoff_utc": "2026-09-07T19:15:00Z",
+      "market": "O1.5",
+      "probability": 0.867392037810767,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "GD Estoril Praia",
+      "away_team": "FC Arouca",
+      "kickoff_utc": "2026-09-07T19:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.6690645327197378,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "GD Estoril Praia",
+      "away_team": "FC Arouca",
+      "kickoff_utc": "2026-09-07T19:15:00Z",
+      "market": "1X",
+      "probability": 0.7356591232679806,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "GD Estoril Praia",
+      "away_team": "FC Arouca",
+      "kickoff_utc": "2026-09-07T19:15:00Z",
+      "market": "X2",
+      "probability": 0.4751535866241453,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Elche CF",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "kickoff_utc": "2026-09-07T19:30:00Z",
+      "market": "O1.5",
+      "probability": 0.7390976115280075,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Elche CF",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "kickoff_utc": "2026-09-07T19:30:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.516962627928913,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Elche CF",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "kickoff_utc": "2026-09-07T19:30:00Z",
+      "market": "1X",
+      "probability": 0.747641263920468,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Elche CF",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "kickoff_utc": "2026-09-07T19:30:00Z",
+      "market": "X2",
+      "probability": 0.5035523546724778,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "SBV Excelsior",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "market": "O1.5",
+      "probability": 0.9006364696797863,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "SBV Excelsior",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.6962695486051527,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "SBV Excelsior",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "market": "1X",
+      "probability": 0.7884992442089356,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "NEC",
+      "away_team": "SBV Excelsior",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "market": "X2",
+      "probability": 0.39760289911281144,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Twente '65",
+      "away_team": "Telstar 1963",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "market": "O1.5",
+      "probability": 0.6969110313906206,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Twente '65",
+      "away_team": "Telstar 1963",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.45507871784901277,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Twente '65",
+      "away_team": "Telstar 1963",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "market": "1X",
+      "probability": 0.7956271125189962,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "FC Twente '65",
+      "away_team": "Telstar 1963",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "market": "X2",
+      "probability": 0.45795199004243325,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Moreirense FC",
+      "away_team": "Sport Lisboa e Benfica",
+      "kickoff_utc": "2026-09-09T19:45:00Z",
+      "market": "O1.5",
+      "probability": 0.7258427611990026,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Moreirense FC",
+      "away_team": "Sport Lisboa e Benfica",
+      "kickoff_utc": "2026-09-09T19:45:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.4383567732714931,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Moreirense FC",
+      "away_team": "Sport Lisboa e Benfica",
+      "kickoff_utc": "2026-09-09T19:45:00Z",
+      "market": "1X",
+      "probability": 0.3671468191290622,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "Moreirense FC",
+      "away_team": "Sport Lisboa e Benfica",
+      "kickoff_utc": "2026-09-09T19:45:00Z",
+      "market": "X2",
+      "probability": 0.8542921568054819,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-10T19:15:00Z",
+      "market": "O1.5",
+      "probability": 0.7814100889800326,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-10T19:15:00Z",
+      "market": "BTTS_YES",
+      "probability": 0.5356235345534602,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-10T19:15:00Z",
+      "market": "1X",
+      "probability": 0.4223882800364309,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    },
+    {
+      "source": "internal-model",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-10T19:15:00Z",
+      "market": "X2",
+      "probability": 0.8012361083357248,
+      "observed_at": "2026-09-04T09:24:03.104460Z",
+      "decimal_odds": null
+    }
+  ]
+}

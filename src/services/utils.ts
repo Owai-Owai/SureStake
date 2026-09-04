@@ -92,7 +92,9 @@ export function formatKickoffTime(kickoffTime: string, dateCategory: 'today' | '
     if (offset === -120) tzSuffix = ' CAT';
     if (offset === -180) tzSuffix = ' EAT';
     if (offset === 0) tzSuffix = ' GMT';
-  } catch (e) {}
+  } catch {
+    // Retain the WAT fallback when timezone information is unavailable.
+  }
   
   if (dateCategory === 'today') {
     const dateStr = formatDate(today);

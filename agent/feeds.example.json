@@ -1,0 +1,14 @@
+{
+  "source": "provider-name",
+  "predictions": [
+    {
+      "home_team": "Arsenal FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2030-01-01T15:00:00Z",
+      "market": "O1.5",
+      "probability": 0.78,
+      "decimal_odds": 1.30,
+      "observed_at": "2029-12-31T12:00:00Z"
+    }
+  ]
+}

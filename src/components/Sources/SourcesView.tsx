@@ -1,16 +1,18 @@
 import React from 'react';
-import { mockSources } from '../../services/mockData';
+import { isDemoMode, sources } from '../../services/predictionData';
 
 export const SourcesView: React.FC = () => {
   return (
     <div className="sources-view-section fade-in">
       <h2 className="modal-title" style={{ marginBottom: '8px' }}>Where Predictions Come From</h2>
       <p style={{ fontSize: '0.9rem', color: 'var(--md-sys-color-on-surface-variant)', lineHeight: '1.4', marginBottom: '20px' }}>
-        We scrape major algorithmic soccer indices every 4 hours, run them through our consensus checker, and validate them using our Poisson regression model. A prediction is shown only if <strong>&ge; 3 of 5 sources</strong> agree.
+        {isDemoMode
+          ? 'Demo mode is active. The source statistics below are illustrative and must not be used for betting.'
+          : 'No live prediction sources are connected. Source accuracy will appear only after auditable ingestion and result tracking are implemented.'}
       </p>
 
       <div className="sources-list">
-        {mockSources.map((source) => (
+        {sources.map((source) => (
           <div key={source.name} className="source-card">
             <div className="source-card-header">
               <span className="source-name">{source.name}</span>
@@ -49,7 +51,7 @@ export const SourcesView: React.FC = () => {
       <div className="why-card" style={{ marginTop: '24px', backgroundColor: 'var(--md-sys-color-surface-container)' }}>
         <h3 className="why-title" style={{ color: 'var(--md-sys-color-on-surface)' }}>Ingestion Parameters</h3>
         <p style={{ fontSize: '0.85rem', lineHeight: '1.5', color: 'var(--md-sys-color-on-surface-variant)' }}>
-          To ensure a 95% accuracy guarantee, we exclude high-variance markets. We only evaluate:
+          Proposed markets for the future verified pipeline:
         </p>
         <ul className="why-list" style={{ marginTop: '8px', fontSize: '0.85rem', color: 'var(--md-sys-color-on-surface-variant)' }}>
           <li><strong>Over 1.5 Goals:</strong> Matches with high xG differentials.</li>

@@ -5,14 +5,6 @@ import asyncio
 from datetime import datetime, timedelta
 import requests
 
-import subprocess
-import sys
-
-def install_dependencies():
-    print("Required dependencies not found. Installing...")
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "python-dotenv", "google-antigravity", "requests"])
-    print("Dependencies installed successfully.\n")
-
 
 try:
     # pyrefly: ignore [missing-import]
@@ -20,11 +12,11 @@ try:
     # pyrefly: ignore [missing-import]
     from google.antigravity import Agent, LocalAgentConfig, CapabilitiesConfig
 except ImportError:
-    install_dependencies()
-    # pyrefly: ignore [missing-import]
-    from dotenv import load_dotenv
-    # pyrefly: ignore [missing-import]
-    from google.antigravity import Agent, LocalAgentConfig, CapabilitiesConfig
+    print(
+        "Missing dependencies. Run: python -m pip install -r agent/requirements.txt",
+        file=sys.stderr,
+    )
+    raise
 
 # Load environment variables from current directory or parent directory
 load_dotenv()
@@ -111,8 +103,6 @@ def get_fixtures(league: str) -> str:
     Returns:
         A formatted string listing the upcoming fixtures.
     """
-    import xml.etree.ElementTree as ET
-    
     # Normalize input
     league_normalized = str(league).strip().lower()
     
@@ -130,9 +120,10 @@ def get_fixtures(league: str) -> str:
                 code = c
                 break
                 
-    # If still not found, default to "PRE" (returns all pre-season/MLS matches)
+    # Unknown input must not silently broaden to every competition.
     if not code:
-        code = "PRE"
+        supported = ", ".join(sorted(LEAGUE_CODES))
+        return f"Unsupported league '{league}'. Supported codes: {supported}."
         
     league_name = LEAGUE_CODES.get(code, code)
     
@@ -140,11 +131,11 @@ def get_fixtures(league: str) -> str:
     live_matches = []
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Accept": "application/xml, text/xml, */*"
+        "Accept": "application/json"
     }
-    
-    start_date = datetime.strptime("2026-07-18", "%Y-%m-%d")
-    fetch_success = False
+
+    start_date = datetime.now().astimezone()
+    errors = []
     
     # Loop over today and the next 7 days
     for i in range(8):
@@ -153,40 +144,30 @@ def get_fixtures(league: str) -> str:
         url = f"https://api.fotmob.com/matches?date={date_str}"
         try:
             response = requests.get(url, headers=headers, timeout=5)
-            if response.status_code == 200:
-                root = ET.fromstring(response.text)
-                leagues_found = root.findall('.//league')
-                for lg in leagues_found:
-                    lg_name = lg.get('name', '')
-                    lg_code = lg.get('ccode', '')
-                    
-                    for match in lg.findall('.//match'):
-                        h_el = match.find('home')
-                        a_el = match.find('away')
-                        
-                        home_name = h_el.text if h_el is not None else match.get('homeName')
-                        away_name = a_el.text if a_el is not None else match.get('awayName')
-                        if not home_name:
-                            home_name = match.get('hTeam')
-                        if not away_name:
-                            away_name = match.get('aTeam')
-                            
-                        time_val = match.get('time', '')
-                        
+            response.raise_for_status()
+            payload = response.json()
+            for league_block in payload.get("leagues", []):
+                lg_name = league_block.get("name", "")
+                lg_code = league_block.get("ccode", "")
+                for match in league_block.get("matches", []):
+                    home = match.get("home", {})
+                    away = match.get("away", {})
+                    home_name = home.get("name")
+                    away_name = away.get("name")
+                    status = match.get("status", {})
+                    utc_time = status.get("utcTime")
+                    if home_name and away_name and utc_time:
                         live_matches.append({
                             "homeTeam": home_name,
                             "awayTeam": away_name,
-                            "date": current_date.strftime('%Y-%m-%d'),
-                            "time": time_val,
+                            "dateTime": utc_time,
                             "league": lg_name,
-                            "leagueCode": lg_code
+                            "leagueCode": lg_code,
                         })
-                fetch_success = True
         except Exception as e:
-            # Silent fail for individual date requests, print warning to stderr
-            print(f"[Warning] Failed to fetch live data for {date_str}: {e}", file=sys.stderr)
+            errors.append(f"{date_str}: {e}")
             
-    if fetch_success and live_matches:
+    if live_matches:
         # Filter matches by the requested league code or name
         filtered_matches = []
         for m in live_matches:
@@ -217,28 +198,25 @@ def get_fixtures(league: str) -> str:
             # Deduplicate just in case
             seen_matches = set()
             for m in filtered_matches:
-                match_str = f"{m['homeTeam']} vs {m['awayTeam']} (Kick-off: {m['date']} {m['time']} UTC)"
+                match_str = f"{m['homeTeam']} vs {m['awayTeam']} (Kick-off: {m['dateTime']})"
                 if match_str not in seen_matches:
                     seen_matches.add(match_str)
                     result_lines.append(f"- {match_str} [League: {m['league']}]")
             return "\n".join(result_lines)
             
-    # Mock data fallback
-    mock_list = MOCK_FIXTURES.get(code)
-    if not mock_list and code == "PRE":
-        mock_list = MOCK_FIXTURES.get("PRE")
-        
-    if not mock_list:
-        mock_list = [
-            {"homeTeam": f"{league_name} Team A", "awayTeam": f"{league_name} Team B", "date": "2026-07-20 15:00", "status": "SCHEDULED"},
-            {"homeTeam": f"{league_name} Team C", "awayTeam": f"{league_name} Team D", "date": "2026-07-21 16:00", "status": "SCHEDULED"}
-        ]
-        
-    result_lines = [f"Upcoming fixtures for {league_name} (Mock Data Fallback):"]
-    for m in mock_list:
-        result_lines.append(f"- {m['homeTeam']} vs {m['awayTeam']} (Kick-off: {m['date']} UTC)")
-        
-    return "\n".join(result_lines)
+    # Test fixtures are available only through an explicit development switch.
+    if os.getenv("SURESTAKE_ENABLE_DEMO_FIXTURES") == "true":
+        mock_list = MOCK_FIXTURES.get(code, [])
+        result_lines = [f"DEMO ONLY — fixtures for {league_name}:"]
+        for m in mock_list:
+            result_lines.append(f"- {m['homeTeam']} vs {m['awayTeam']} (Stored demo date: {m['date']} UTC)")
+        return "\n".join(result_lines)
+
+    detail = f" Last error: {errors[-1]}" if errors else ""
+    return (
+        f"Live fixtures are unavailable for {league_name}. "
+        "No mock fixtures were substituted." + detail
+    )
 
 async def main():
     # Load API Key from environment

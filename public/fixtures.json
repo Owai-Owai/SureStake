@@ -1,0 +1,1196 @@
+{
+  "generated_at": "2026-09-04T09:23:33.570412Z",
+  "provider": "football-data.org",
+  "fixtures": [
+    {
+      "fixture_id": "football-data:559699",
+      "competition": "Ligue 1",
+      "home_team": "Olympique Lyonnais",
+      "away_team": "AJ Auxerre",
+      "kickoff_utc": "2026-09-04T17:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558250",
+      "competition": "Eredivisie",
+      "home_team": "Sparta Rotterdam",
+      "away_team": "PEC Zwolle",
+      "kickoff_utc": "2026-09-04T18:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565791",
+      "competition": "Bundesliga",
+      "home_team": "VfB Stuttgart",
+      "away_team": "1. FC K\u00f6ln",
+      "kickoff_utc": "2026-09-04T18:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558609",
+      "competition": "Serie A",
+      "home_team": "Genoa CFC",
+      "away_team": "Como 1907",
+      "kickoff_utc": "2026-09-04T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560566",
+      "competition": "Premier League",
+      "home_team": "Ipswich Town FC",
+      "away_team": "Liverpool FC",
+      "kickoff_utc": "2026-09-04T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564667",
+      "competition": "Primera Division",
+      "home_team": "Real Betis Balompi\u00e9",
+      "away_team": "Real Madrid CF",
+      "kickoff_utc": "2026-09-04T19:00:00Z",
+      "status": "2026-09-04 18:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559697",
+      "competition": "Ligue 1",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "AS Monaco FC",
+      "kickoff_utc": "2026-09-04T19:05:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567299",
+      "competition": "Primeira Liga",
+      "home_team": "FC Porto",
+      "away_team": "Moreirense FC",
+      "kickoff_utc": "2026-09-04T19:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561820",
+      "competition": "Championship",
+      "home_team": "Lincoln City FC",
+      "away_team": "Southampton FC",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560571",
+      "competition": "Premier League",
+      "home_team": "Newcastle United FC",
+      "away_team": "AFC Bournemouth",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561813",
+      "competition": "Championship",
+      "home_team": "Preston North End FC",
+      "away_team": "Blackburn Rovers FC",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561815",
+      "competition": "Championship",
+      "home_team": "Stoke City FC",
+      "away_team": "Charlton Athletic FC",
+      "kickoff_utc": "2026-09-05T11:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558616",
+      "competition": "Serie A",
+      "home_team": "ACF Fiorentina",
+      "away_team": "Torino FC",
+      "kickoff_utc": "2026-09-05T13:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565792",
+      "competition": "Bundesliga",
+      "home_team": "Borussia M\u00f6nchengladbach",
+      "away_team": "SV 07 Elversberg",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565790",
+      "competition": "Bundesliga",
+      "home_team": "Bayer 04 Leverkusen",
+      "away_team": "1. FC Union Berlin",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565787",
+      "competition": "Bundesliga",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "Borussia Dortmund",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565793",
+      "competition": "Bundesliga",
+      "home_team": "SC Paderborn 07",
+      "away_team": "SC Freiburg",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565785",
+      "competition": "Bundesliga",
+      "home_team": "SV Werder Bremen",
+      "away_team": "RB Leipzig",
+      "kickoff_utc": "2026-09-05T13:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561812",
+      "competition": "Championship",
+      "home_team": "Portsmouth FC",
+      "away_team": "Cardiff City FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560562",
+      "competition": "Premier League",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Tottenham Hotspur FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561818",
+      "competition": "Championship",
+      "home_team": "Millwall FC",
+      "away_team": "Bolton Wanderers FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561814",
+      "competition": "Championship",
+      "home_team": "West Bromwich Albion FC",
+      "away_team": "Watford FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560568",
+      "competition": "Premier League",
+      "home_team": "Fulham FC",
+      "away_team": "Crystal Palace FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561810",
+      "competition": "Championship",
+      "home_team": "Sheffield United FC",
+      "away_team": "Norwich City FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560564",
+      "competition": "Premier League",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Leeds United FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561816",
+      "competition": "Championship",
+      "home_team": "West Ham United FC",
+      "away_team": "Derby County FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561817",
+      "competition": "Championship",
+      "home_team": "Burnley FC",
+      "away_team": "Bristol City FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561809",
+      "competition": "Championship",
+      "home_team": "Queens Park Rangers FC",
+      "away_team": "Middlesbrough FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560563",
+      "competition": "Premier League",
+      "home_team": "Manchester City FC",
+      "away_team": "Coventry City FC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560565",
+      "competition": "Premier League",
+      "home_team": "Brentford FC",
+      "away_team": "Sunderland AFC",
+      "kickoff_utc": "2026-09-05T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564663",
+      "competition": "Primera Division",
+      "home_team": "Athletic Club",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "kickoff_utc": "2026-09-05T14:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567297",
+      "competition": "Primeira Liga",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "FC Famalic\u00e3o",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558251",
+      "competition": "Eredivisie",
+      "home_team": "NEC",
+      "away_team": "Feyenoord Rotterdam",
+      "kickoff_utc": "2026-09-05T14:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559695",
+      "competition": "Ligue 1",
+      "home_team": "Racing Club de Lens",
+      "away_team": "FC Lorient",
+      "kickoff_utc": "2026-09-05T15:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558614",
+      "competition": "Serie A",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "SSC Napoli",
+      "kickoff_utc": "2026-09-05T16:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564660",
+      "competition": "Primera Division",
+      "home_team": "Rayo Vallecano de Madrid",
+      "away_team": "Real Racing Club de Santander",
+      "kickoff_utc": "2026-09-05T16:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565789",
+      "competition": "Bundesliga",
+      "home_team": "FC Schalke 04",
+      "away_team": "FC Bayern M\u00fcnchen",
+      "kickoff_utc": "2026-09-05T16:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560569",
+      "competition": "Premier League",
+      "home_team": "Hull City AFC",
+      "away_team": "Aston Villa FC",
+      "kickoff_utc": "2026-09-05T16:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558252",
+      "competition": "Eredivisie",
+      "home_team": "FC Utrecht",
+      "away_team": "Go Ahead Eagles",
+      "kickoff_utc": "2026-09-05T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567296",
+      "competition": "Primeira Liga",
+      "home_team": "FC Alverca",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-05T17:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567293",
+      "competition": "Primeira Liga",
+      "home_team": "CS Mar\u00edtimo",
+      "away_team": "Sport Lisboa e Benfica",
+      "kickoff_utc": "2026-09-05T17:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558253",
+      "competition": "Eredivisie",
+      "home_team": "AFC Ajax",
+      "away_team": "PSV",
+      "kickoff_utc": "2026-09-05T18:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559701",
+      "competition": "Ligue 1",
+      "home_team": "OGC Nice",
+      "away_team": "Le Mans FC",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558611",
+      "competition": "Serie A",
+      "home_team": "AS Roma",
+      "away_team": "Atalanta BC",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559693",
+      "competition": "Ligue 1",
+      "home_team": "Le Havre AC",
+      "away_team": "Stade Brestois 29",
+      "kickoff_utc": "2026-09-05T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554991",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "RB Bragantino",
+      "away_team": "EC Bahia",
+      "kickoff_utc": "2026-09-05T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558254",
+      "competition": "Eredivisie",
+      "home_team": "Willem II Tilburg",
+      "away_team": "SBV Excelsior",
+      "kickoff_utc": "2026-09-05T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564662",
+      "competition": "Primera Division",
+      "home_team": "Villarreal CF",
+      "away_team": "RC Deportivo La Coru\u00f1a",
+      "kickoff_utc": "2026-09-05T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561811",
+      "competition": "Championship",
+      "home_team": "Swansea City AFC",
+      "away_team": "Wrexham AFC",
+      "kickoff_utc": "2026-09-05T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567298",
+      "competition": "Primeira Liga",
+      "home_team": "Sporting Clube de Portugal",
+      "away_team": "CD Nacional",
+      "kickoff_utc": "2026-09-05T19:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554998",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "S\u00e3o Paulo FC",
+      "away_team": "CA Mineiro",
+      "kickoff_utc": "2026-09-05T21:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554995",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "Fluminense FC",
+      "away_team": "CR Vasco da Gama",
+      "kickoff_utc": "2026-09-06T00:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558255",
+      "competition": "Eredivisie",
+      "home_team": "FC Groningen",
+      "away_team": "FC Twente '65",
+      "kickoff_utc": "2026-09-06T10:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561819",
+      "competition": "Championship",
+      "home_team": "Birmingham City FC",
+      "away_team": "Wolverhampton Wanderers FC",
+      "kickoff_utc": "2026-09-06T11:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558256",
+      "competition": "Eredivisie",
+      "home_team": "SC Heerenveen",
+      "away_team": "AZ",
+      "kickoff_utc": "2026-09-06T12:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558257",
+      "competition": "Eredivisie",
+      "home_team": "Telstar 1963",
+      "away_team": "SC Cambuur-Leeuwarden",
+      "kickoff_utc": "2026-09-06T12:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558615",
+      "competition": "Serie A",
+      "home_team": "Frosinone Calcio",
+      "away_team": "Venezia FC",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559700",
+      "competition": "Ligue 1",
+      "home_team": "ES Troyes AC",
+      "away_team": "RC Strasbourg Alsace",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560567",
+      "competition": "Premier League",
+      "home_team": "Everton FC",
+      "away_team": "Manchester United FC",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558612",
+      "competition": "Serie A",
+      "home_team": "Parma Calcio 1913",
+      "away_team": "AC Monza",
+      "kickoff_utc": "2026-09-06T13:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565788",
+      "competition": "Bundesliga",
+      "home_team": "Hamburger SV",
+      "away_team": "1. FSV Mainz 05",
+      "kickoff_utc": "2026-09-06T13:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554993",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "Coritiba FBC",
+      "away_team": "Mirassol FC",
+      "kickoff_utc": "2026-09-06T14:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564659",
+      "competition": "Primera Division",
+      "home_team": "Valencia CF",
+      "away_team": "FC Barcelona",
+      "kickoff_utc": "2026-09-06T14:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567300",
+      "competition": "Primeira Liga",
+      "home_team": "CD Santa Clara",
+      "away_team": "Rio Ave FC",
+      "kickoff_utc": "2026-09-06T14:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558258",
+      "competition": "Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "Fortuna Sittard",
+      "kickoff_utc": "2026-09-06T14:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559698",
+      "competition": "Ligue 1",
+      "home_team": "Angers SCO",
+      "away_team": "Stade Rennais FC 1901",
+      "kickoff_utc": "2026-09-06T15:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:565786",
+      "competition": "Bundesliga",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "FC Augsburg",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:560570",
+      "competition": "Premier League",
+      "home_team": "Arsenal FC",
+      "away_team": "Chelsea FC",
+      "kickoff_utc": "2026-09-06T15:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558613",
+      "competition": "Serie A",
+      "home_team": "Bologna FC 1909",
+      "away_team": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-09-06T16:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564666",
+      "competition": "Primera Division",
+      "home_team": "M\u00e1laga CF",
+      "away_team": "Levante UD",
+      "kickoff_utc": "2026-09-06T16:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564664",
+      "competition": "Primera Division",
+      "home_team": "Deportivo Alav\u00e9s",
+      "away_team": "CA Osasuna",
+      "kickoff_utc": "2026-09-06T16:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567294",
+      "competition": "Primeira Liga",
+      "home_team": "Vit\u00f3ria SC",
+      "away_team": "Casa Pia AC",
+      "kickoff_utc": "2026-09-06T17:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:559694",
+      "competition": "Ligue 1",
+      "home_team": "Olympique de Marseille",
+      "away_team": "Paris FC",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558618",
+      "competition": "Serie A",
+      "home_team": "Juventus FC",
+      "away_team": "AC Milan",
+      "kickoff_utc": "2026-09-06T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554997",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "Clube do Remo",
+      "away_team": "CR Flamengo",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564661",
+      "competition": "Primera Division",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Sevilla FC",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554994",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "Cruzeiro EC",
+      "away_team": "CA Paranaense",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554996",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "SC Internacional",
+      "away_team": "Santos FC",
+      "kickoff_utc": "2026-09-06T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567301",
+      "competition": "Primeira Liga",
+      "home_team": "Gil Vicente FC",
+      "away_team": "Acad\u00e9mico de Viseu FC",
+      "kickoff_utc": "2026-09-06T19:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554990",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "Botafogo FR",
+      "away_team": "SE Palmeiras",
+      "kickoff_utc": "2026-09-06T21:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554992",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "SC Corinthians Paulista",
+      "away_team": "Chapecoense AF",
+      "kickoff_utc": "2026-09-06T22:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558610",
+      "competition": "Serie A",
+      "home_team": "Cagliari Calcio",
+      "away_team": "US Lecce",
+      "kickoff_utc": "2026-09-07T16:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564665",
+      "competition": "Primera Division",
+      "home_team": "Getafe CF",
+      "away_team": "RC Celta de Vigo",
+      "kickoff_utc": "2026-09-07T17:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558617",
+      "competition": "Serie A",
+      "home_team": "Udinese Calcio",
+      "away_team": "SS Lazio",
+      "kickoff_utc": "2026-09-07T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567295",
+      "competition": "Primeira Liga",
+      "home_team": "GD Estoril Praia",
+      "away_team": "FC Arouca",
+      "kickoff_utc": "2026-09-07T19:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:564658",
+      "competition": "Primera Division",
+      "home_team": "Elche CF",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "kickoff_utc": "2026-09-07T19:30:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:554999",
+      "competition": "Campeonato Brasileiro S\u00e9rie A",
+      "home_team": "EC Vit\u00f3ria",
+      "away_team": "Gr\u00eamio FBPA",
+      "kickoff_utc": "2026-09-07T23:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575324",
+      "competition": "UEFA Champions League",
+      "home_team": "PAE AEK",
+      "away_team": "LASK Linz",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558233",
+      "competition": "Eredivisie",
+      "home_team": "NEC",
+      "away_team": "SBV Excelsior",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575323",
+      "competition": "UEFA Champions League",
+      "home_team": "Club Brugge KV",
+      "away_team": "Aston Villa FC",
+      "kickoff_utc": "2026-09-08T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561822",
+      "competition": "Championship",
+      "home_team": "Southampton FC",
+      "away_team": "Swansea City AFC",
+      "kickoff_utc": "2026-09-08T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561830",
+      "competition": "Championship",
+      "home_team": "Wrexham AFC",
+      "away_team": "Burnley FC",
+      "kickoff_utc": "2026-09-08T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561824",
+      "competition": "Championship",
+      "home_team": "Cardiff City FC",
+      "away_team": "Stoke City FC",
+      "kickoff_utc": "2026-09-08T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561823",
+      "competition": "Championship",
+      "home_team": "Watford FC",
+      "away_team": "Preston North End FC",
+      "kickoff_utc": "2026-09-08T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561821",
+      "competition": "Championship",
+      "home_team": "Blackburn Rovers FC",
+      "away_team": "Sheffield United FC",
+      "kickoff_utc": "2026-09-08T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575328",
+      "competition": "UEFA Champions League",
+      "home_team": "Lille OSC",
+      "away_team": "Real Betis Balompi\u00e9",
+      "kickoff_utc": "2026-09-08T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575326",
+      "competition": "UEFA Champions League",
+      "home_team": "FC Porto",
+      "away_team": "Manchester City FC",
+      "kickoff_utc": "2026-09-08T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561827",
+      "competition": "Championship",
+      "home_team": "Bolton Wanderers FC",
+      "away_team": "West Ham United FC",
+      "kickoff_utc": "2026-09-08T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575327",
+      "competition": "UEFA Champions League",
+      "home_team": "Borussia Dortmund",
+      "away_team": "Villarreal CF",
+      "kickoff_utc": "2026-09-08T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575325",
+      "competition": "UEFA Champions League",
+      "home_team": "Real Madrid CF",
+      "away_team": "FC Internazionale Milano",
+      "kickoff_utc": "2026-09-08T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561826",
+      "competition": "Championship",
+      "home_team": "Wolverhampton Wanderers FC",
+      "away_team": "Portsmouth FC",
+      "kickoff_utc": "2026-09-09T00:00:00Z",
+      "status": "2026-09-16 17:45:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575330",
+      "competition": "UEFA Champions League",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Viking FK",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575329",
+      "competition": "UEFA Champions League",
+      "home_team": "FC Barcelona",
+      "away_team": "Feyenoord Rotterdam",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:558239",
+      "competition": "Eredivisie",
+      "home_team": "FC Twente '65",
+      "away_team": "Telstar 1963",
+      "kickoff_utc": "2026-09-09T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561832",
+      "competition": "Championship",
+      "home_team": "Norwich City FC",
+      "away_team": "Birmingham City FC",
+      "kickoff_utc": "2026-09-09T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561829",
+      "competition": "Championship",
+      "home_team": "Derby County FC",
+      "away_team": "West Bromwich Albion FC",
+      "kickoff_utc": "2026-09-09T18:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575332",
+      "competition": "UEFA Champions League",
+      "home_team": "Paris Saint-Germain FC",
+      "away_team": "\u0160K Slovan Bratislava",
+      "kickoff_utc": "2026-09-09T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575334",
+      "competition": "UEFA Champions League",
+      "home_team": "Sporting Clube de Portugal",
+      "away_team": "Galatasaray SK",
+      "kickoff_utc": "2026-09-09T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575333",
+      "competition": "UEFA Champions League",
+      "home_team": "SSC Napoli",
+      "away_team": "Arsenal FC",
+      "kickoff_utc": "2026-09-09T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:561831",
+      "competition": "Championship",
+      "home_team": "Charlton Athletic FC",
+      "away_team": "Queens Park Rangers FC",
+      "kickoff_utc": "2026-09-09T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575331",
+      "competition": "UEFA Champions League",
+      "home_team": "Liverpool FC",
+      "away_team": "Club Atl\u00e9tico de Madrid",
+      "kickoff_utc": "2026-09-09T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567282",
+      "competition": "Primeira Liga",
+      "home_team": "Moreirense FC",
+      "away_team": "Sport Lisboa e Benfica",
+      "kickoff_utc": "2026-09-09T19:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575336",
+      "competition": "UEFA Champions League",
+      "home_team": "PSV",
+      "away_team": "FK Shakhtar Donetsk",
+      "kickoff_utc": "2026-09-10T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575335",
+      "competition": "UEFA Champions League",
+      "home_team": "Fenerbah\u00e7e SK",
+      "away_team": "AS Roma",
+      "kickoff_utc": "2026-09-10T16:45:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575338",
+      "competition": "UEFA Champions League",
+      "home_team": "Manchester United FC",
+      "away_team": "Sabah FK",
+      "kickoff_utc": "2026-09-10T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575340",
+      "competition": "UEFA Champions League",
+      "home_team": "SK Slavia Praha",
+      "away_team": "Racing Club de Lens",
+      "kickoff_utc": "2026-09-10T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575337",
+      "competition": "UEFA Champions League",
+      "home_team": "FC Bayern M\u00fcnchen",
+      "away_team": "FK Bod\u00f8/Glimt",
+      "kickoff_utc": "2026-09-10T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:575339",
+      "competition": "UEFA Champions League",
+      "home_team": "Como 1907",
+      "away_team": "RB Leipzig",
+      "kickoff_utc": "2026-09-10T19:00:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "fixture_id": "football-data:567276",
+      "competition": "Primeira Liga",
+      "home_team": "CF Estrela da Amadora",
+      "away_team": "Sporting Clube de Braga",
+      "kickoff_utc": "2026-09-10T19:15:00Z",
+      "status": "TIMED",
+      "home_score": null,
+      "away_score": null
+    }
+  ]
+}

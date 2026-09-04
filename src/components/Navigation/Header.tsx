@@ -12,7 +12,7 @@ export const Header: React.FC = () => {
           <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-2 14.5l-3.5-3.5 1.41-1.41L10 13.67l5.59-5.59 1.41 1.41-7 7z" />
         </svg>
         <span className="brand-text">SureStake</span>
-        <span className="tagline-badge">95% Guarantee</span>
+        <span className="tagline-badge">Predictions must be verified</span>
       </div>
 
       <div className="header-actions">

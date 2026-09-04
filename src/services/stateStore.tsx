@@ -67,6 +67,8 @@ export const StateProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   );
 };
 
+// The provider and hook intentionally share this small state module.
+// eslint-disable-next-line react-refresh/only-export-components
 export const useAppState = () => {
   const context = useContext(StateContext);
   if (!context) {

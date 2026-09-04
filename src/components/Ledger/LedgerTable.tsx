@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { mockLedger } from '../../services/mockData';
 import type { LedgerEntry } from '../../services/mockData';
+import { ledger } from '../../services/predictionData';
 import { useAppState } from '../../services/stateStore';
 
 export const LedgerTable: React.FC = () => {
@@ -8,7 +8,7 @@ export const LedgerTable: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
 
   // Filter items based on search query
-  const filteredLedger = mockLedger.filter((entry) => {
+  const filteredLedger = ledger.filter((entry) => {
     const query = searchTerm.toLowerCase();
     return (
       entry.match.toLowerCase().includes(query) ||

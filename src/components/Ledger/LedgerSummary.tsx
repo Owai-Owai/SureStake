@@ -1,11 +1,12 @@
 import React from 'react';
-import { mockLedgerStats } from '../../services/mockData';
+import { ledgerStats, isDemoMode } from '../../services/predictionData';
 
 export const LedgerSummary: React.FC = () => {
-  const stats = mockLedgerStats;
+  const stats = ledgerStats;
 
   return (
     <div className="ledger-summary">
+      {!isDemoMode && <p>No verified prediction outcomes have been recorded yet.</p>}
       {/* Yesterday */}
       <div className="summary-card">
         <span className="summary-period">Yesterday</span>
